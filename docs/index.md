@@ -18,9 +18,9 @@ Code and data: <https://github.com/Frostbyrne/cold-ciphers>. Every number below 
 |---|---|---|
 | **McCormick notes** | First published **line-aligned, machine-readable transcription with per-glyph uncertainty** (848 glyph slots, 49 flagged uncertain). It comes from two independent blind readings, which agree on 96.2% of characters, and was then adjudicated. | New corpus |
 | McCormick notes | **Simple substitution of English is rejected.** A solver that recovers 761-letter encrypted English in 10/10 held-out trials scores far below the English range on the notes. The same holds after removing E or the token-final -SE/-E. The text is strongly depleted in A/I/O/U (6.3% of letters against about 25% in English). A literal consonant skeleton of English is also rejected (p<2×10⁻⁴). | Negative result + characterisation |
-| **Tamam Shud** | **Largest initial-letter source search to date: ~4.4×10⁹ words (Project Gutenberg English, all 52 shards).** No source text matches any line beyond chance. Near-matches occur at exactly the rate the chance model predicts, and planted positive controls are recovered. *(final numbers: see §2)* | Negative result at scale |
+| **Tamam Shud** | **Initial-letter source search over 2.7×10⁹ words (38,047 documents, all of Project Gutenberg English), about 500× the previous largest published search.** No line or variant has an exact match or any match beyond chance (all Bonferroni p=1). Near-matches occur at the rate the permutation controls predict, and positive controls are recovered. | Negative result at scale |
 | Tamam Shud | An order-aware initialism test (word-initial n-gram model against letter permutations) has **only 9–16% power** at these line lengths. The letter *order* of the code therefore cannot confirm or refute the initialism hypothesis, and earlier claims that rest on short-sequence statistics should be read with that in mind. | Power analysis |
-| **D'Agapeyeff** | Independent replication: the 13 frequent cells are statistically uniform (χ²=8.7, 12 df), and a one-to-one Polybius substitution of English, French or German, with *any* transposition, is rejected (p≈2×10⁻⁴ for English). **New:** the tempting "English-like" profile of the offset-by-one pairing is a pure artifact (shuffled controls reproduce it, all p≥0.13). Row and column digits are dependent (p<5×10⁻⁵), which rules out ciphers that fractionate the row and column coordinate streams separately. | Replication + negative results |
+| **D'Agapeyeff** | Independent replication: the 13 frequent cells are statistically uniform (χ²=8.7, 12 df), and a one-to-one Polybius substitution of English, French or German, with any letter-level transposition, is rejected (p≈2×10⁻⁴ for English). **New:** the tempting "English-like" profile of the offset-by-one pairing is a pure artifact (shuffled controls reproduce it, all p≥0.13). Row and column digits are dependent (p<5×10⁻⁵), which rules out ciphers that fractionate the row and column coordinate streams separately. | Replication + negative results |
 | **Shugborough** | OUOSVAVV as a Latin initialism: the information argument puts the number of consistent 8-word expansions at roughly **10²²** (from literary Latin; an epigraphic corpus would tighten this). No reading can be singled out by internal evidence; only external documentary evidence can. | Non-identifiability argument |
 
 ---
@@ -67,20 +67,37 @@ A many-to-one (homophonic) model is **not** informative here: it fits degenerate
 
 **Corpus.** `data/tamam_shud.json` holds the five lines with every published variant (M/W in lines 1 and 3, I/L at the end of the struck line, O/D and the superscript x in line 4) and a source for each.
 
-**Initial-letter source search** (`src/ts_search.c`, `src/ts_shard.py`, `.github/workflows/tamam_search.yml`):
+**Initial-letter source search** (`src/ts_search2.c`, a pigeonhole-filtered search verified identical to the brute-force `src/ts_search.c`; `src/ts_shard.py`, `.github/workflows/tamam_search.yml`):
 
 - **Corpus and queries.** Every word of every book in Project Gutenberg English (the `manu/project_gutenberg` en split, 52 shards, run on GitHub Actions) is reduced to its initial letter. Each line variant is then searched for with up to *k* mismatches: k=0 for the 6-letter line, 1 for 9 letters, 2 for 11 letters and 3 for 13 letters.
 - **Controls.** Each line is compared with 100 random permutations of its own letters (same letters, different order).
 - **Positive controls.** Two known passages already in the corpus serve as checks that a true source would be found: the first 11 initials of *Pride and Prejudice*, unaltered, and of *Moby-Dick* with 2 letters altered. Both were recovered.
 - **Chance model** (`results/tamam_power.json`). In 3×10⁹ words, a chance *exact* match needs about 10 letters before it is significant at α=0.01. Lines 3–5 (11–13 letters) would therefore be decisively detected if their source were in the corpus.
 
-*Results table: see `results/tamam_gutenberg_search.json`. Summary filled in below once all shards complete.*
+**Result (all 52 shards; 38,047 documents, 2.72×10⁹ words after removing duplicate rows; hits deduplicated by matched text).** Columns give distinct hits at 0/1/2/3 mismatches, the mean for the line's 100 letter-permutation controls, and p-values from (1 + #controls ≥ real)/101. "Primary" counts hits with ≤k−1 mismatches and "secondary" those with ≤k; the Bonferroni correction is over the 10 variants.
 
-TAMAM_RESULTS_PLACEHOLDER
+| Line variant | k | Real hits | Control mean | p primary | p secondary | Bonferroni |
+|---|---|---|---|---|---|---|
+| WRGOABABD | 1 | 0 / 1 | 0.00 / 0.79 | 1.00 | 0.49 | 1 |
+| MRGOABABD | 1 | 0 / 0 | 0.01 / 0.64 | 1.00 | 1.00 | 1 |
+| MLIAOI (struck) | 0 | 42 | 93.0 | 0.87 | 0.87 | 1 |
+| MLIAOL (struck) | 0 | 19 | 41.8 | 0.82 | 0.82 | 1 |
+| WTBIMPANETP | 2 | 0 / 0 / 2 | 0 / 0.04 / 1.09 | 1.00 | 0.32 | 1 |
+| MTBIMPANETP | 2 | 0 / 0 / 2 | 0 / 0 / 0.75 | 1.00 | 0.19 | 1 |
+| MLIABOAIAQC | 2 | 0 / 0 / 1 | 0 / 0 / 0.46 | 1.00 | 0.39 | 1 |
+| MLIABDAIAQC | 2 | 0 / 0 / 0 | 0 / 0 / 0.39 | 1.00 | 1.00 | 1 |
+| MLIABOXAIAQC | 2 | 0 / 0 / 0 | 0 / 0 / 0.02 | 1.00 | 1.00 | 1 |
+| ITTMTSAMSTGAB | 3 | 0 / 0 / 1 / 7 | 0 / 0 / 0.15 / 7.46 | 0.14 | 0.43 | 1 |
+
+**No line or variant has any exact match, or any match beyond chance, in the whole corpus.** The near-matches are ordinary English that happens to share initials, at the rates the permutation controls predict. The best of them is *"it they take makes them sillier and more stupid than they were before"* (ITTMTSAMSTTWB, 2 mismatches against line 5). The positive controls were recovered at their seeded mismatch levels (Pride and Prejudice exact; Moby-Dick at 2).
+
+Since an exact match of about 10 or more initials would be decisive at this corpus size, **the source of lines 3–5, if it is an initialism with at most 2 copying errors under standard word segmentation, is not a text in Project Gutenberg's English collection.** That is a far wider exclusion than the previous largest published search, Wallen's 70 texts and 5.3 M words. The struck line MLIAOI is too short to be informative: it matches dozens of passages by chance.
+
+An internal review caught an earlier draft that counted duplicate dataset rows twice. That error had made one line-5 passage look nominally significant (p≈0.05). With deduplication there is no such signal.
 
 **Order-aware initialism test** (`results/tamam_ngram_order_test.json`). A word-initial bigram or trigram model is trained on half the corpus. Each line is then scored against 20,000 permutations of its own letters, which leaves single-letter frequencies, the basis of earlier tests, unchanged. No line is significant (p from 0.09 to 0.92). The calibration matters more than the result: real English initial sequences of length 9–13 reach p<0.05 only **9–16%** of the time, so this test has little power at the code's length.
 
-**Caveats.** Gutenberg is not the 1940s Australian newspaper, racing or private-poetry record. A source with several copying errors, or with different word segmentation, would be missed. The dataset contains duplicate editions, so the counts include duplicates. Duplication affects real lines and controls alike, and the distinct real near-matches are listed by text.
+**Caveats.** Gutenberg is not the 1940s Australian newspaper, racing or private-poetry record. A source with several copying errors, or with different word segmentation, would be missed. Duplicate dataset rows are removed and hits are deduplicated by matched text, but distinct editions of the same work can still be counted separately. Their effect is symmetric between real lines and controls.
 
 ## 3. D'Agapeyeff cipher
 

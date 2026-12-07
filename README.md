@@ -12,7 +12,7 @@ No decipherment is claimed. Every claim below comes with code, a null model and 
   - 848 glyph slots, 49 flagged uncertain.
   - Two blind independent readers agree on 96.2% of characters; every disagreement was then adjudicated.
 - **McCormick: simple substitution of English is rejected.** A calibrated solver recovers encrypted held-out English 10/10 at the same length, yet scores the notes far outside the English range. The text is strongly depleted in A/I/O/U.
-- **Tamam Shud: initial-letter source search over ~4.4 billion words of Project Gutenberg English**, with planted positive controls and permutation controls. No line matches any source beyond chance, and near-matches occur at the predicted chance rate.
+- **Tamam Shud: initial-letter source search over 2.7 billion words (38,047 documents, all of Project Gutenberg English)**, with positive controls and 100 permutation controls per line. No line or variant has an exact match or any match beyond chance (all Bonferroni p=1).
 - **Tamam Shud: power analysis.** Order-based initialism tests have only ~9–16% power at the code's line lengths. An exact source match of 10 or more letters would be decisive in a corpus of 3 billion words.
 - **D'Agapeyeff: replication plus two new negative results.**
   - Replication: one-to-one Polybius substitution of English, French or German, with any letter-level transposition, is rejected (p≈2×10⁻⁴ for English).

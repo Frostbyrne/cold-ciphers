@@ -17,9 +17,9 @@ Policy: share only verified results, at most one well-formed item per finding, w
 
 ### 2. Prof. Derek Abbott (University of Adelaide): Tamam Shud
 - Target: Derek Abbott, School of EEE, University of Adelaide (address on the university staff page)
-- Subject: Tamam Shud code: initial-letter search over ~4.4 billion words, with controls (open data)
+- Subject: Tamam Shud code: initial-letter search over ~2.7 billion words, with controls (open data)
 - Body:
-  > Dear Prof. Abbott, we ran an initial-letter source search for all five lines and their published variants (M/W, I/L, O/D, superscript x) over the full Project Gutenberg English corpus, about 4.4×10⁹ words. Lines were allowed up to k mismatches and compared with 100 letter-permutation controls per line, and planted positive controls were recovered. No line matches beyond chance, and near-matches occur at the predicted chance rate. We also show that order-based initialism tests have only ~10–15% power at these line lengths. Code, data and results: https://github.com/Frostbyrne/cold-ciphers ; write-up: https://frostbyrne.github.io/cold-ciphers/. We hope it is useful for your cross-off list.
+  > Dear Prof. Abbott, we ran an initial-letter source search for all five lines and their published variants (M/W, I/L, O/D, superscript x) over the full Project Gutenberg English corpus, about 2.7×10⁹ words (38,047 documents). Lines were allowed up to k mismatches and compared with 100 letter-permutation controls per line, and known-passage positive controls were recovered. No line matches beyond chance, and near-matches occur at the predicted chance rate. We also show that order-based initialism tests have only ~10–15% power at these line lengths. Code, data and results: https://github.com/Frostbyrne/cold-ciphers ; write-up: https://frostbyrne.github.io/cold-ciphers/. We hope it is useful for your cross-off list.
 
 ### 3. Wikipedia talk page: Ricky McCormick's encrypted notes
 - Target: https://en.wikipedia.org/wiki/Talk:Ricky_McCormick%27s_encrypted_notes

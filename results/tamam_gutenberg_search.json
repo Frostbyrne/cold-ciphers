@@ -1,10 +1,10 @@
 {
- "n_shards": 32,
- "n_docs": 23475,
- "n_words": 1698711535,
- "doc_ids_seen_in_more_than_one_shard": 14,
- "raw_hits": 10007,
- "dedup_hits": 9773,
+ "n_shards": 52,
+ "n_docs": 38047,
+ "n_words": 2715713766,
+ "doc_ids_seen_in_more_than_one_shard": 21,
+ "raw_hits": 15870,
+ "dedup_hits": 15277,
  "lines": {
   "L1v0": {
    "query": "WRGOABABD",
@@ -15,10 +15,10 @@
    ],
    "control_mean_by_mismatch": [
     0.0,
-    0.43
+    0.79
    ],
    "p_primary": 1.0,
-   "p_secondary": 0.31683168316831684,
+   "p_secondary": 0.48514851485148514,
    "p_primary_bonferroni": 1,
    "p_secondary_bonferroni": 1,
    "hits": [
@@ -43,7 +43,7 @@
    ],
    "control_mean_by_mismatch": [
     0.01,
-    0.38
+    0.64
    ],
    "p_primary": 1.0,
    "p_secondary": 1.0,
@@ -55,10 +55,10 @@
    "query": "MLIAOI",
    "kmax": 0,
    "hits_by_mismatch": [
-    26
+    42
    ],
    "control_mean_by_mismatch": [
-    59.65
+    92.97
    ],
    "p_primary": 0.8712871287128713,
    "p_secondary": 0.8712871287128713,
@@ -290,10 +290,150 @@
      "qid": "L2v0",
      "query": "MLIAOI",
      "mism": 0,
+     "doc": "42992-8",
+     "word_index": 128241,
+     "match": "modest livelihood is also obtained in",
+     "context": "the sweepings of goldsmiths shops A modest livelihood is also obtained in some places by extracting gold from"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "48057-0",
+     "word_index": 11981,
+     "match": "much less impressive and often indeed",
+     "context": "her own ends in a manner much less impressive and often indeed singularly undignified but certainly not less"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "9909-8",
+     "word_index": 12178,
+     "match": "MR LISTLESS I am overwhelmed I",
+     "context": "Fatout reeled out singing THE HONOURABLE MR LISTLESS I am overwhelmed I never saw the rascal in such"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "1898-0",
+     "word_index": 15226,
+     "match": "married life imply acceptance of its",
+     "context": "gives me but three years of married life imply acceptance of its laws Hence the most vehement passion"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
      "doc": "47679-0",
      "word_index": 90259,
      "match": "my lord I am obliged in",
      "context": "crowns your other virtues But here my lord I am obliged in common prudence to stop short and"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "43868-0",
+     "word_index": 186687,
+     "match": "much less indigenous among ourselves if",
+     "context": "is more sprightly or diverting seems much less indigenous among ourselves if we may judge by our older"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "39260-8",
+     "word_index": 11448,
+     "match": "Mrs Lyons is an old inhabitant",
+     "context": "to an anchor might be got Mrs Lyons is an old inhabitant and for years was a constant"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "11103-8",
+     "word_index": 46989,
+     "match": "much local interest and often indeed",
+     "context": "In this way many works of much local interest and often indeed of equal merit to those they"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "13996-8",
+     "word_index": 120827,
+     "match": "minutes lost in admiration of its",
+     "context": "ugly He stood for a few minutes lost in admiration of its eccentricity Thus interested he was not"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "248-0",
+     "word_index": 68443,
+     "match": "make little It also occurs in",
+     "context": "belate to make late belittle to make little It also occurs in certain nouns adverbs and prepositions p"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "41499-8",
+     "word_index": 11362,
+     "match": "men left it and once in",
+     "context": "it Once after Mirko and his men left it and once in when Suleiman Pasha held it sent"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "2687-0",
+     "word_index": 78715,
+     "match": "my lord in all our interests",
+     "context": "cried his lordship sharply What else my lord in all our interests exclaimed the Secretary and he rose"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "2950-0",
+     "word_index": 61450,
+     "match": "Mistress Leoline is an orphan I",
+     "context": "that I know of I imagine Mistress Leoline is an orphan I know there was not a living"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "35371-8",
+     "word_index": 28943,
+     "match": "My life is an Odyssey I",
+     "context": "off lands returns to his home My life is an Odyssey I have suffered many shipwrecks many a"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "33101-8",
+     "word_index": 35206,
+     "match": "might look in again Once in",
+     "context": "escaped with the proviso that she might look in again Once in the street her confidence returned and"
     },
     {
      "control": false,
@@ -310,20 +450,20 @@
      "qid": "L2v0",
      "query": "MLIAOI",
      "mism": 0,
-     "doc": "40464-8",
-     "word_index": 55396,
-     "match": "my love is another's Oh I",
-     "context": "do not love you and that my love is another's Oh I am not that sort of man"
+     "doc": "5614-0",
+     "word_index": 56388,
+     "match": "moves lead into an opening in",
+     "context": "it could by a transposition of moves lead into an opening in which P QB is played in"
     },
     {
      "control": false,
      "qid": "L2v0",
      "query": "MLIAOI",
      "mism": 0,
-     "doc": "16426-8",
-     "word_index": 92272,
-     "match": "me Leave it alone or it",
-     "context": "cane my Indian attendant immediately warned me Leave it alone or it will make you fall down precipices"
+     "doc": "56681-0",
+     "word_index": 5857,
+     "match": "meanwhile lost in admiration of its",
+     "context": "waiting for a fog to lift meanwhile lost in admiration of its enveloping beauty fragments of architecture a"
     }
    ]
   },
@@ -331,13 +471,13 @@
    "query": "MLIAOL",
    "kmax": 0,
    "hits_by_mismatch": [
-    13
+    19
    ],
    "control_mean_by_mismatch": [
-    26.48
+    41.75
    ],
-   "p_primary": 0.801980198019802,
-   "p_secondary": 0.801980198019802,
+   "p_primary": 0.8217821782178217,
+   "p_secondary": 0.8217821782178217,
    "p_primary_bonferroni": 1,
    "p_secondary_bonferroni": 1,
    "hits": [
@@ -456,10 +596,70 @@
      "qid": "L2v1",
      "query": "MLIAOL",
      "mism": 0,
+     "doc": "36112-8",
+     "word_index": 61050,
+     "match": "man Lessen it as on last",
+     "context": "has ever varied in the normal man Lessen it as on last night and the result is distressing"
+    },
+    {
+     "control": false,
+     "qid": "L2v1",
+     "query": "MLIAOL",
+     "mism": 0,
+     "doc": "3476-0",
+     "word_index": 53216,
+     "match": "my lord I am only looking",
+     "context": "is now revealing to you No my lord I am only looking at a hawk which hovers about"
+    },
+    {
+     "control": false,
+     "qid": "L2v1",
+     "query": "MLIAOL",
+     "mism": 0,
+     "doc": "7378-0",
+     "word_index": 59082,
+     "match": "monotonous life in an oyster like",
+     "context": "in complete content in a quiet monotonous life in an oyster like way till suddenly there was an"
+    },
+    {
+     "control": false,
+     "qid": "L2v1",
+     "query": "MLIAOL",
+     "mism": 0,
+     "doc": "47421-0",
+     "word_index": 6023,
+     "match": "M Lesbazeilles interesting article on Les",
+     "context": "there appeared in the Revue philosophique M Lesbazeilles interesting article on Les bases psychologiques de la religion Although"
+    },
+    {
+     "control": false,
+     "qid": "L2v1",
+     "query": "MLIAOL",
+     "mism": 0,
      "doc": "2578-8",
      "word_index": 72971,
      "match": "must love it as one loves",
      "context": "a corporation says and orator one must love it as one loves a family whereas the affections and"
+    },
+    {
+     "control": false,
+     "qid": "L2v1",
+     "query": "MLIAOL",
+     "mism": 0,
+     "doc": "51261-0",
+     "word_index": 16330,
+     "match": "Mar Lord Invertyle and others learnt",
+     "context": "the castle The young Earl of Mar Lord Invertyle and others learnt their lessons with their King at"
+    },
+    {
+     "control": false,
+     "qid": "L2v1",
+     "query": "MLIAOL",
+     "mism": 0,
+     "doc": "31718-8",
+     "word_index": 20065,
+     "match": "manner lost its air of Lady",
+     "context": "the case to George himself Rosie's manner lost its air of Lady Bountiful and she pleaded Janet's cause"
     },
     {
      "control": false,
@@ -479,15 +679,15 @@
    "hits_by_mismatch": [
     0,
     0,
-    1
+    2
    ],
    "control_mean_by_mismatch": [
     0.0,
-    0.01,
-    0.82
+    0.04,
+    1.09
    ],
    "p_primary": 1.0,
-   "p_secondary": 0.5247524752475248,
+   "p_secondary": 0.31683168316831684,
    "p_primary_bonferroni": 1,
    "p_secondary_bonferroni": 1,
    "hits": [
@@ -500,6 +700,16 @@
      "word_index": 3678,
      "match": "with the biscuit in my pocket and got upon the poop",
      "context": "have said after leaving the baker with the biscuit in my pocket and got upon the poop The skipper had gone below with"
+    },
+    {
+     "control": false,
+     "qid": "L3v0",
+     "query": "WTBIMPANETP",
+     "mism": 2,
+     "doc": "51319-0",
+     "word_index": 7687,
+     "match": "when birch bark is more pliable and is easier to peel",
+     "context": "spring because that is the time when birch bark is more pliable and is easier to peel off of the trees The young"
     }
    ]
   },
@@ -514,10 +724,10 @@
    "control_mean_by_mismatch": [
     0.0,
     0.0,
-    0.52
+    0.75
    ],
    "p_primary": 1.0,
-   "p_secondary": 0.12871287128712872,
+   "p_secondary": 0.18811881188118812,
    "p_primary_bonferroni": 1,
    "p_secondary_bonferroni": 1,
    "hits": [
@@ -554,10 +764,10 @@
    "control_mean_by_mismatch": [
     0.0,
     0.0,
-    0.3
+    0.46
    ],
    "p_primary": 1.0,
-   "p_secondary": 0.25742574257425743,
+   "p_secondary": 0.38613861386138615,
    "p_primary_bonferroni": 1,
    "p_secondary_bonferroni": 1,
    "hits": [
@@ -584,7 +794,7 @@
    "control_mean_by_mismatch": [
     0.0,
     0.0,
-    0.26
+    0.39
    ],
    "p_primary": 1.0,
    "p_secondary": 1.0,
@@ -603,7 +813,7 @@
    "control_mean_by_mismatch": [
     0.0,
     0.0,
-    0.0
+    0.02
    ],
    "p_primary": 1.0,
    "p_secondary": 1.0,
@@ -618,17 +828,17 @@
     0,
     0,
     1,
-    4
+    7
    ],
    "control_mean_by_mismatch": [
     0.0,
     0.0,
-    0.08,
-    4.85
+    0.15,
+    7.46
    ],
-   "p_primary": 0.07920792079207921,
-   "p_secondary": 0.4752475247524752,
-   "p_primary_bonferroni": 0.7920792079207921,
+   "p_primary": 0.13861386138613863,
+   "p_secondary": 0.42574257425742573,
+   "p_primary_bonferroni": 1,
    "p_secondary_bonferroni": 1,
    "hits": [
     {
@@ -680,6 +890,36 @@
      "word_index": 40099,
      "match": "time That turns me the stomach as you say Thanks thanks Antonio but",
      "context": "Troouble let us not lose the time That turns me the stomach as you say Thanks thanks Antonio but take it away I cannot more"
+    },
+    {
+     "control": false,
+     "qid": "L5v0",
+     "query": "ITTMTSAMSTGAB",
+     "mism": 3,
+     "doc": "36962-8",
+     "word_index": 151751,
+     "match": "interest In the meantime the public agitation was stilled Time gave a better",
+     "context": "life for me assumed a new interest In the meantime the public agitation was stilled Time gave a better perspective to the case Mr Peary"
+    },
+    {
+     "control": false,
+     "qid": "L5v0",
+     "query": "ITTMTSAMSTGAB",
+     "mism": 3,
+     "doc": "55809-0",
+     "word_index": 51372,
+     "match": "in the West makes the statement that ever since the general adoption by",
+     "context": "River Iowa An old time hunter in the West makes the statement that ever since the general adoption by Indians of firearms for hunting it"
+    },
+    {
+     "control": false,
+     "qid": "L5v0",
+     "query": "ITTMTSAMSTGAB",
+     "mism": 3,
+     "doc": "44004-8",
+     "word_index": 227222,
+     "match": "Indicating the area between Elm Street and Main Street the grassy area between",
+     "context": "to an aerial photograph Mr STERN Indicating the area between Elm Street and Main Street the grassy area between the two streets Did you observe"
     }
    ]
   }
@@ -690,8 +930,8 @@
    "hits_by_mismatch": [
     1,
     0,
-    5,
-    338
+    9,
+    539
    ],
    "examples": [
     {
