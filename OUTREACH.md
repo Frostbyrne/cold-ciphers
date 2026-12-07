@@ -6,7 +6,10 @@ Policy: share only verified results, at most one well-formed item per finding, w
 
 | Date | Target | Item | URL | Status |
 |---|---|---|---|---|
-| (filled in as items are filed) | | | | |
+| 2026-12-07 | jmullo/dagapeyeff | D'Agapeyeff: offset-1 artifact + row/column dependence (negative results for exclusion list) | https://github.com/jmullo/dagapeyeff/issues/1 | open |
+| 2026-12-07 | ashtonwallen/ciphers | Somerton Man: 2.7B-word initial-letter search, no matches | https://github.com/ashtonwallen/ciphers/issues/1 | open |
+| 2026-12-07 | Frostbyrne/cold-ciphers | v1.0 release | https://github.com/Frostbyrne/cold-ciphers/releases/tag/v1.0 | published |
+| n/a | ChaseHendrick/dagapeyeff | issues are disabled on that repo; nothing filed | | skipped |
 
 ## Drafts for items that need a human account or email (queued for the user/monitor to review)
 
