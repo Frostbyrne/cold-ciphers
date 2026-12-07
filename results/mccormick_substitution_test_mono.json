@@ -1,0 +1,95 @@
+{
+ "as_is/mono": {
+  "n": 761,
+  "real": -5.29447,
+  "plaintext_head": "LARLYANDSINAILYADSNDTILOWSANAGCAINAGSINSTUUAINAGSINCATGSINALSINUGSNPERVERATUNOWHENOTHEATUNDEGSGGCOHEKGGCKATUNLBYINVERSTUSAINGSINVERSTUSAINAOFIANAOYINTSIENTCOSIN",
+  "shuffle_null": [
+   -6.07117,
+   -6.03927,
+   -6.07649,
+   -6.0698,
+   -6.05062,
+   -5.89157,
+   -5.99618,
+   -5.92917,
+   -5.97503,
+   -6.08751
+  ],
+  "heldout_english": [
+   -4.1725,
+   -4.13102,
+   -4.14298,
+   -4.0466,
+   -4.08428,
+   -4.16372,
+   -4.4157,
+   -4.10983,
+   -4.09488,
+   -4.11359
+  ],
+  "null_max": -5.89157,
+  "eng_min": -4.4157
+ },
+ "drop_all_E/mono": {
+  "n": 629,
+  "real": -5.39205,
+  "plaintext_head": "TALTUAKESASTUAKEKNSTRYEAAHCASAHESENDDASAHESCANHESATESDHEFILMILANDRYPIRNPIANDKIHEHHCRPIGHHCGANDTBUSMILENDEASHESMILENDEASARWSAARUSNESINCRESMILANDKIMILANDRSTIESEIS",
+  "shuffle_null": [
+   -5.97198,
+   -5.93774,
+   -6.03774,
+   -5.9388,
+   -6.05266,
+   -5.9434,
+   -6.0694,
+   -5.95109,
+   -6.02099,
+   -6.01017
+  ],
+  "heldout_english": [
+   -4.07578,
+   -4.17172,
+   -4.2271,
+   -4.29726,
+   -4.21378,
+   -4.14973,
+   -4.04332,
+   -4.24638,
+   -4.15608,
+   -4.0911
+  ],
+  "null_max": -5.93774,
+  "eng_min": -4.29726
+ },
+ "strip_token_final_SE_or_E/mono": {
+  "n": 611,
+  "real": -5.5171,
+  "plaintext_head": "MARMPATHIASMPAHIHNSMOFIATALGASTALISTINDDASTALIGANLIAMIDLITCERVERANDOFBEONBEANDHELILLGOBEULLGUANDMZPVERINDIALIVERINDIAAOWSATAOPNISENGOIVERANDHEVERANDTOSMTEISTIES",
+  "shuffle_null": [
+   -6.19129,
+   -6.13461,
+   -6.14952,
+   -6.21512,
+   -6.21073,
+   -6.12373,
+   -6.03215,
+   -6.02148,
+   -6.18047,
+   -6.13872
+  ],
+  "heldout_english": [
+   -4.0352,
+   -4.22462,
+   -4.1294,
+   -4.06887,
+   -4.19919,
+   -4.13045,
+   -4.09707,
+   -4.08962,
+   -4.13919,
+   -4.27644
+  ],
+  "null_max": -6.02148,
+  "eng_min": -4.27644
+ }
+}

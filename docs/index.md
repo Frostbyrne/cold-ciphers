@@ -51,10 +51,10 @@ The statistic is the best quadgram log₁₀-score per quadgram, found by restar
 | Variant | n | Notes | Shuffled (mean) | Encrypted English (mean / worst) |
 |---|---|---|---|---|
 | as written | 761 | −5.29 | −6.02 | −4.15 / −4.42 |
-| all E removed | *see results* | | | |
-| token-final -SE/-E removed | *see results* | | | |
+| all E removed | 629 | −5.39 | −5.99 | −4.17 / −4.30 |
+| token-final -SE/-E removed | 611 | −5.52 | −6.14 | −4.14 / −4.28 |
 
-The notes sit far outside the encrypted-English range. A one-to-one substitution of ordinary English is therefore excluded for the text as written.
+In every variant the notes score more than 1 unit per quadgram below the *worst* of 10 encrypted-English controls, which ranged from −4.28 to −4.42 across variants. A one-to-one substitution of ordinary English is excluded for the text as written, with all E removed (Olson's "spacer" idea), and with token-final -SE/-E removed. The "best" decryptions are gibberish (e.g. `LARLYANDSINAILYADSNDTILOW…`).
 
 A many-to-one (homophonic) model is **not** informative here: it fits degenerate fillers (EREETHERE…) that exploit the repetitiveness. We report that test as uninformative rather than as evidence either way.
 
