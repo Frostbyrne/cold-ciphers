@@ -1,0 +1,38 @@
+# Ricky McCormick notes: adjudicated consensus transcription (cold-ciphers v1)
+# Method: two independent blind readers (A, B) from FBI public-domain scans (Wikimedia Commons), adjudicated by a third pass.
+# Notation: [X|Y] = uncertain, X preferred; {X} = struck/overwritten glyph; # = blot; ? = illegible. Spaces = visible gaps (approximate).
+# Columns: id <TAB> text <TAB> region <TAB> agreement(A vs B, first choices, chars) <TAB> notes
+n1.00	P1	page-mark	2/2	circled page number top right
+n1.01	(MND MK NE[A|M] RSE-N-S{M|A}KNARE)	note1	21/24	struck glyph between S and K
+n1.01m	(ACSM)	note1-margin	5/7	first glyph after paren overwritten; paren doubled at end
+n1.02	#TFRNENP[I|L]NSENP[R|B]SERCB[B|R]NSENPRSE INC	note1	30/32	leading blot
+n1.03	PRSE NM[R|A]SE [B|8|O]PRE[H|T]LDWLDNCBE(TFXL[E|I] TCXL NCBE)	note1	36/38	glyph before PRE heavily overwritten
+n1.04	AL-{P}RPPIT XLYPPIY NCBE MGKSE WLDRCBRNSE PRSE	note1	39/39
+n1.05	WLDRCBRNSE N.T O[S|6]NE[N|#]TKSE-CR[S|6]LE-C[I|Z]TRSE WLDNCBE	note1	40/42	overwriting in NE?TKSE and CITRSE
+n1.06	ALWLDNCBET[S|E]MELRSERLSENRGLSNEAS N WLDNCBE	note1	38/38
+n1.07	(NOPFSE NLSRE NCBE)NTE GDDMNSENCURERCBRNE	note1	38/38
+n1.08	(TENE TFRNE NCB[R|P]TSE NCBE ING)	note1	25/25
+n1.09	(FLRSE PRSE ONDE 71 NCBE)	note1	21/21
+n1.10	(CDNSE PRSE ONS[B|D]E 74 NCBE)	note1	22/22	B overwritten
+n1.11	(PR[T|7|F]SE PRSE ONREDE 75 NCBE)	note1	23/23
+n1.12	(TF NRCMSP SOLEMRDELUSE TOTE WLD N WLDNCBE)	note1	37/37
+n1.13	<194 WLD'S NCBE) (TRFX[L|C][)|>|7]	note1	20/21	opens with angle bracket
+n2.01	A[L|K]PNTE GLSE-SE ERTE	note2-loopA	17/17
+n2.02	VLSE MTSE-CTSE-L[U|W]SE-FRTSE	note2-loopA	24/24
+n2.03	PNRTRSE ON[P|D]RSE WLD NCBE	note2-loopA	19/20
+n2.04	N WLDXLRCMSP NEWLD STS {M}E XL	note2-loopA	23/23	toner smudge right side
+n2.05	[D|B][U|V]LMT 6TUNSE NCBEX[L|C]	note2-loopA	16/17	smudge at end
+n2.06	(MUNSAR[S|6]TEN MUNARSE)	note2-loopB	19/19	stroke joins loop A to this paren
+n2.07	KLSE-L[R|K]STE-TRSE-T[R|H][S|6]E-MKSE N-MKSE	note2-loopB	30/31
+n2.08	(SAE[O|6]NSE SE NM[R|B]SE)	note2-loopB	15/16	sits on loop line
+n2.09	NMNRCBRNSE PTE 2[A|N|P]TE WSR[C|E]B[R|K]?SE	note2-loopC	22/26	end of line under smudge; glyph count uncertain
+n2.10	86 MLSE 74 SPRKSE 29{K}ENO[S|B|8]OLE 17[5|S]R[T|7]RSE	note2-loopC	30/32	smudge
+n2.11	35 6LE CLGSE [J|N]UNUTKE [D|B]KRSE PSESHLE	note2-loopC	27/29
+n2.12	6[S|5]1 MTCSE HTCSE NCUTCTRS NMRE	note2-loopC	24/25
+n2.13	99.845 ZUNEPLSENCRSEAORTSENSRSENBSE	note2-loopC	32/34	B overwritten
+n2.14	NSREONSE P[U|V]TSE WLDNCBE (3XORL)	note2-loopC/D-boundary	26/27
+n2.15	#NMSE NRSE [I|1]N2NTRLERCBRNSE NTSRCR[S|6]NE	note2-loopD	31/33	raised small glyph before NE
+n2.16	LSPNSENGSPSE MKSE[R|K]BSENCBE A[V|U] XLR	note2-loopD	28/30	possible apostrophe in XL'R
+n2.17	HMCRENMRENCBE	note2-loopD	13/13
+n2.18	1/2 MUNDDLSE	note2-loopD	11/11
+n2.19	D-W-M[I|/][Y|4] [M|H][P|R]L XDRLX	note2-loopE	15/15	small separate loop

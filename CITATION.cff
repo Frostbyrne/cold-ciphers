@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this transcription, corpus or code, please cite it as below."
+title: "Cold Ciphers: rigorous tests and machine-readable corpora for the McCormick notes, Tamam Shud code, D'Agapeyeff cipher and Shugborough inscription"
+authors:
+  - name: "Frostbyrne"
+version: "1.0.0"
+date-released: "2026-12-07"
+url: "https://github.com/Frostbyrne/cold-ciphers"
+repository-code: "https://github.com/Frostbyrne/cold-ciphers"
+license: MIT
+keywords: [cryptanalysis, unsolved ciphers, Ricky McCormick, Tamam Shud, Somerton Man, D'Agapeyeff, Shugborough, transcription, historical cryptology]

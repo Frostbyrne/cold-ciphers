@@ -1,0 +1,447 @@
+[
+ {
+  "id": "n1.00",
+  "A": "P1",
+  "B": "P1",
+  "agree": 2,
+  "len": 2,
+  "diffs": []
+ },
+ {
+  "id": "n1.01",
+  "A": "(MND MKNEA RSE-N-S{A}KNARE)",
+  "B": "(MND M[K|U] NE{M} [R|Q]SE-N-S{M}-KNARE)",
+  "agree": 21,
+  "len": 24,
+  "diffs": [
+   [
+    "replace",
+    "A",
+    "M"
+   ],
+   [
+    "replace",
+    "A",
+    "M-"
+   ]
+  ]
+ },
+ {
+  "id": "n1.01m",
+  "A": "(#A[L|C]SM)",
+  "B": "{T}(ACSM)",
+  "agree": 5,
+  "len": 7,
+  "diffs": [
+   [
+    "insert",
+    "",
+    "T"
+   ],
+   [
+    "delete",
+    "#",
+    ""
+   ],
+   [
+    "replace",
+    "L",
+    "C"
+   ]
+  ]
+ },
+ {
+  "id": "n1.02",
+  "A": "#TFRNENP[I|L]NSENP[R|B]SERCB[B|R]NSENPRSEINC",
+  "B": "#TFRNENP[L|T]NSENPBSERCBBNSENPRSE INC",
+  "agree": 30,
+  "len": 32,
+  "diffs": [
+   [
+    "replace",
+    "I",
+    "L"
+   ],
+   [
+    "replace",
+    "R",
+    "B"
+   ]
+  ]
+ },
+ {
+  "id": "n1.03",
+  "A": "PRSE NMRSE [O|B]PRE[H|T]LDWLDNCBE(TFXLE TCXL NCBE)",
+  "B": "PRSE N M[R|A]SE {B}PRE HLD WLDNCBE(TFXL[I|E] TCXL NCBE)",
+  "agree": 36,
+  "len": 38,
+  "diffs": [
+   [
+    "replace",
+    "O",
+    "B"
+   ],
+   [
+    "replace",
+    "E",
+    "I"
+   ]
+  ]
+ },
+ {
+  "id": "n1.04",
+  "A": "AL-{P}RPPIT XLY PPIY NCBE M[G|E]KSE WLDRCBRNSE PRSE",
+  "B": "AL-{P}RPPIT XLYPPIY NCBE MGKSE WLDRCBRNSE PRSE",
+  "agree": 39,
+  "len": 39,
+  "diffs": []
+ },
+ {
+  "id": "n1.05",
+  "A": "WLDRCBRNSE N.T O[S|6]NE[N|W]TKSE-CR[S|6]LE-C[I|Z]TRSE WLDNCBE",
+  "B": "WLDRCBRNSE N T O[S|6]NE#TKSE-CR[S|G]LE-C{I}TRSE WLDNCBE",
+  "agree": 40,
+  "len": 42,
+  "diffs": [
+   [
+    "delete",
+    ".",
+    ""
+   ],
+   [
+    "replace",
+    "N",
+    "#"
+   ]
+  ]
+ },
+ {
+  "id": "n1.06",
+  "A": "ALWLDNCBET[S|E]MELRSERLSENRGLSNEAS N WLDNCBE",
+  "B": "ALWLDNCBET[S|E]MELRSERLSE[N|V]RGLSNEAS N W[L|I]DNCBE",
+  "agree": 38,
+  "len": 38,
+  "diffs": []
+ },
+ {
+  "id": "n1.07",
+  "A": "(NOPFSE NLSRE NCBE)NTE GDDMNSENCURERCBRNE",
+  "B": "(NO[P|F]FSE NLSRE NCBE)NTE GDDMNSENCU[R|K]ERCBRNE",
+  "agree": 38,
+  "len": 38,
+  "diffs": []
+ },
+ {
+  "id": "n1.08",
+  "A": "(TENE TFRNE NCB[R|P]TSENCBE ING)",
+  "B": "(TENE TFRNE NCB[R|P]TSE NCBE ING)",
+  "agree": 25,
+  "len": 25,
+  "diffs": []
+ },
+ {
+  "id": "n1.09",
+  "A": "(FLRSE PRSE ONDE 71 NCBE)",
+  "B": "(FLRSE PRSE ONDE 71 NCBE)",
+  "agree": 21,
+  "len": 21,
+  "diffs": []
+ },
+ {
+  "id": "n1.10",
+  "A": "(CDNSE PRSE ONS[B|D]E 74 NCBE)",
+  "B": "(CDNSE PRSE ONS{B}E 74 NCBE)",
+  "agree": 22,
+  "len": 22,
+  "diffs": []
+ },
+ {
+  "id": "n1.11",
+  "A": "(PR[T|7]SE PRSE ONREDE 75 NCBE)",
+  "B": "(PR[T|F]SE PRSE ONREDE 75 NCBE)",
+  "agree": 23,
+  "len": 23,
+  "diffs": []
+ },
+ {
+  "id": "n1.12",
+  "A": "(TF NRCMSP SOLEMRDELUSE TOTE WLD N WLDNCBE)",
+  "B": "(TF NRCMSP SOLEMRDELUSE TOTE WLD N WLDNCBE)",
+  "agree": 37,
+  "len": 37,
+  "diffs": []
+ },
+ {
+  "id": "n1.13",
+  "A": "<194 WLD'S NCBE) (TRFX[L|C][>|)]",
+  "B": "<[1|)]94 WLD'S NCBE) (TRFX[L|C][)|7]",
+  "agree": 20,
+  "len": 21,
+  "diffs": [
+   [
+    "replace",
+    ">",
+    ")"
+   ]
+  ]
+ },
+ {
+  "id": "n2.01",
+  "A": "A[L|K]PNTE GLSE-SE ERTE",
+  "B": "A[L|K]PNTE GLSE-SE ERTE",
+  "agree": 17,
+  "len": 17,
+  "diffs": []
+ },
+ {
+  "id": "n2.02",
+  "A": "VLSE MTSE-CTSE-L[U|W]SE-FRTSE",
+  "B": "VLSE MTSE-CTSE-[LU|W]SE-FRTSE",
+  "agree": 24,
+  "len": 24,
+  "diffs": []
+ },
+ {
+  "id": "n2.03",
+  "A": "PNRTRSE ONPRSE WLD NCBE",
+  "B": "PN{R}TRSE ON[D|P]RSE WLD NCBE",
+  "agree": 19,
+  "len": 20,
+  "diffs": [
+   [
+    "replace",
+    "P",
+    "D"
+   ]
+  ]
+ },
+ {
+  "id": "n2.04",
+  "A": "N WLDXLRCMSP NEWLD STS {M}E XL",
+  "B": "N WLDXLRCMSP NEWLD STS MEXL",
+  "agree": 23,
+  "len": 23,
+  "diffs": []
+ },
+ {
+  "id": "n2.05",
+  "A": "B[U|V]LMT 6TUNSE NCBEX[L|C]",
+  "B": "D[U|V]LMT [6|B]TUNSE NCBEX[L|C]",
+  "agree": 16,
+  "len": 17,
+  "diffs": [
+   [
+    "replace",
+    "B",
+    "D"
+   ]
+  ]
+ },
+ {
+  "id": "n2.06",
+  "A": "(MUNSAR[S|6]TEN MUNARSE)",
+  "B": "(MUNSA[R|I]STEN M[U|LU] NARSE)",
+  "agree": 19,
+  "len": 19,
+  "diffs": []
+ },
+ {
+  "id": "n2.07",
+  "A": "KLSE-L[K|R]STE-TRSE-T[R|H][S|6]E-MKSE [N|U]-MKSE",
+  "B": "KLSE-LRSTE-TR SE-T[R|H]SE-MKSE N-MKSE",
+  "agree": 30,
+  "len": 31,
+  "diffs": [
+   [
+    "replace",
+    "K",
+    "R"
+   ]
+  ]
+ },
+ {
+  "id": "n2.08",
+  "A": "(SAE[6|O]NSE SE NM[R|B]SE)",
+  "B": "(SAEONSE SE N M[R|B]SE)",
+  "agree": 15,
+  "len": 16,
+  "diffs": [
+   [
+    "replace",
+    "6",
+    "O"
+   ]
+  ]
+ },
+ {
+  "id": "n2.09",
+  "A": "NMNRCB[R|B]NSEPTE 2[N|A]TEWSREBK#[S|E]E",
+  "B": "NMNRCBRNSE PTE 2[P|A]TE WSR[C|E]BRNSE",
+  "agree": 22,
+  "len": 26,
+  "diffs": [
+   [
+    "replace",
+    "N",
+    "P"
+   ],
+   [
+    "replace",
+    "E",
+    "C"
+   ],
+   [
+    "replace",
+    "K#",
+    "RN"
+   ]
+  ]
+ },
+ {
+  "id": "n2.10",
+  "A": "86 MLSE 74 SPRKSE 29{K}ENO[B|8]OLE 175R[T|7]RSE",
+  "B": "86 MLSE 74SPRKSE 29KENO{S}OLE 17[5|S]R[7|T]RSE",
+  "agree": 30,
+  "len": 32,
+  "diffs": [
+   [
+    "replace",
+    "B",
+    "S"
+   ],
+   [
+    "replace",
+    "T",
+    "7"
+   ]
+  ]
+ },
+ {
+  "id": "n2.11",
+  "A": "35 6LE CLGSE [J|N]UNUTKE [B|D]KRSE PSESHLE",
+  "B": "35 [6|G]LE CLGSE N[U|LU]NUTKE {D}KRSE PSESHLE",
+  "agree": 27,
+  "len": 29,
+  "diffs": [
+   [
+    "replace",
+    "J",
+    "N"
+   ],
+   [
+    "replace",
+    "B",
+    "D"
+   ]
+  ]
+ },
+ {
+  "id": "n2.12",
+  "A": "6[S|5]1 MTCSE HTCSE NCUTCTRS NMRE",
+  "B": "651 MTCSE HTCSE NCUTCTRS NMRE",
+  "agree": 24,
+  "len": 25,
+  "diffs": [
+   [
+    "replace",
+    "S",
+    "5"
+   ]
+  ]
+ },
+ {
+  "id": "n2.13",
+  "A": "99.845 ZUNEPLSENCRSEAORTSENSRSEN[B|D]SE",
+  "B": "99.845 ZUNEPLSE NCRSE AO[K|R]TSE N S[K|R]SE N[B|R]SE",
+  "agree": 32,
+  "len": 34,
+  "diffs": [
+   [
+    "replace",
+    "R",
+    "K"
+   ],
+   [
+    "replace",
+    "R",
+    "K"
+   ]
+  ]
+ },
+ {
+  "id": "n2.14",
+  "A": "NSREONSE PVTSE WLDNCBE (3XO[R|P]L)",
+  "B": "NSREONSE PUTSE WLD NCBE (3 XORL)",
+  "agree": 26,
+  "len": 27,
+  "diffs": [
+   [
+    "replace",
+    "V",
+    "U"
+   ]
+  ]
+ },
+ {
+  "id": "n2.15",
+  "A": "#NMSE NRSE IN2NTRLERCB[R|M]NSENTSRCR[6|S]NE",
+  "B": "#NMSE NRSE 1N[2|R]NTRLERCB[R|N]NSE NTS[R|A]CR[S|O]NE",
+  "agree": 31,
+  "len": 33,
+  "diffs": [
+   [
+    "replace",
+    "I",
+    "1"
+   ],
+   [
+    "replace",
+    "6",
+    "S"
+   ]
+  ]
+ },
+ {
+  "id": "n2.16",
+  "A": "LSPNSENGSPSE MKSE[R|K]BSENCBE AV XLR",
+  "B": "LSPNSE N GSPSE MKSE [R|K]BSE NCBE A[U|V] XL'R",
+  "agree": 28,
+  "len": 30,
+  "diffs": [
+   [
+    "replace",
+    "V",
+    "U"
+   ],
+   [
+    "insert",
+    "",
+    "'"
+   ]
+  ]
+ },
+ {
+  "id": "n2.17",
+  "A": "HMCRENMRENCBE",
+  "B": "HM CRE N MRE NCBE",
+  "agree": 13,
+  "len": 13,
+  "diffs": []
+ },
+ {
+  "id": "n2.19",
+  "A": "D-W-M[I|/][Y|4] [M|H][P|R]L XDRLX",
+  "B": "D-W-M[I|/][Y|4] [M|H][P|R]L XDRLX",
+  "agree": 15,
+  "len": 15,
+  "diffs": []
+ },
+ {
+  "id": "n2.18",
+  "A": "1/2 MUNDDLSE",
+  "B": "1/2 MUNDDLSE",
+  "agree": 11,
+  "len": 11,
+  "diffs": []
+ }
+]

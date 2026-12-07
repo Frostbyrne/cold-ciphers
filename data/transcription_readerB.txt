@@ -1,0 +1,34 @@
+n1.00	P1	circled page mark top-right
+n1.01	(MND M[K|U] NE{M} [R|Q]SE-N-S{M}-KNARE)	NE{M}: glyph after NE heavily overwritten (M/A-like); S{M}-K: the hyphen stroke runs straight through an M, likely a strike-out
+n1.01m	{T}(ACSM)	margin, top-right after line 1; opening paren written over a T/F-like glyph; closing paren heavily retraced/doubled
+n1.02	#TFRNENP[L|T]NSENPBSERCBBNSENPRSE INC	initial glyph is a dense blot; 3rd glyph after NP is a crossed t/L shape
+n1.03	PRSE N M[R|A]SE {B}PRE HLD WLDNCBE(TFXL[I|E] TCXL NCBE)	{B}: glyph before PRE overwritten (B/8/O); H drawn as +/ ; TFXL[I|E]: serifed I or Z-like E
+n1.04	AL-{P}RPPIT XLYPPIY NCBE MGKSE WLDRCBRNSE PRSE	{P}: overwritten P/R after AL-; second I of PPIY heavily underscored
+n1.05	WLDRCBRNSE N T O[S|6]NE#TKSE-CR[S|G]LE-C{I}TRSE WLDNCBE	# after ONE: small scribbled glyph (N-like?); {I}: overwritten I/Z; R of TRSE retraced
+n1.06	ALWLDNCBET[S|E]MELRSERLSE[N|V]RGLSNEAS N W[L|I]DNCBE	T[S|E]: underlined S-like glyph; W[L|I]D: L and D blotted/retraced
+n1.07	(NO[P|F]FSE NLSRE NCBE)NTE GDDMNSENCU[R|K]ERCBRNE	second D of GDD retraced; R E after CU smudged/overwritten
+n1.08	(TENE TFRNE NCB[R|P]TSE NCBE ING)	NCB[R|P]: looped glyph with long right tail; G and ) run together
+n1.09	(FLRSE PRSE ONDE 71 NCBE)	
+n1.10	(CDNSE PRSE ONS{B}E 74 NCBE)	{B}: heavily overwritten glyph between S and E (B/E)
+n1.11	(PR[T|F]SE PRSE ONREDE 75 NCBE)	PR[T|F]: crossed 7-like T; P of second PRSE has a stroke through it
+n1.12	(TF NRCMSP SOLEMRDELUSE TOTE WLD N WLDNCBE)	
+n1.13	<[1|)]94 WLD'S NCBE) (TRFX[L|C][)|7]	opening bracket angular <; final closing mark looks like 7 / angular )
+n2.01	A[L|K]PNTE GLSE-SE ERTE	LOOP A (lines n2.01-n2.05); A[L|K]: second glyph retraced/overwritten
+n2.02	VLSE MTSE-CTSE-[LU|W]SE-FRTSE	LOOP A; [LU|W]: short l-stroke joined to u/w shape (same glyph form recurs in n2.06, n2.11)
+n2.03	PN{R}TRSE ON[D|P]RSE WLD NCBE	LOOP A; {R}: heavily overwritten R/K; ON[D|P]: D with crossbar (P overwritten?)
+n2.04	N WLDXLRCMSP NEWLD STS MEXL	LOOP A; MEXL lies inside toner smudge
+n2.05	D[U|V]LMT [6|B]TUNSE NCBEX[L|C]	LOOP A; indented; initial D retraced; end inside toner smudge
+n2.06	(MUNSA[R|I]STEN M[U|LU] NARSE)	LOOP B (lines n2.06-n2.08), banner-shaped; a stroke connects bottom of loop A to the ) of this line; M of MUNS retraced, opening paren heavy
+n2.07	KLSE-LRSTE-TR SE-T[R|H]SE-MKSE N-MKSE	LOOP B; S of T[R|H]SE written 6-like; N-MKSE inside toner smudge
+n2.08	(SAEONSE SE N M[R|B]SE)	LOOP B (just above its bottom boundary)
+n2.09	NMNRCBRNSE PTE 2[P|A]TE WSR[C|E]BRNSE	LOOP C (lines n2.09-n2.13, prob. also n2.14); BRNSE in toner smudge
+n2.10	86 MLSE 74SPRKSE 29KENO{S}OLE 17[5|S]R[7|T]RSE	LOOP C; 8 retraced; K retraced; {S}: overwritten S/8; 175R7RSE in toner smudge
+n2.11	35 [6|G]LE CLGSE N[U|LU]NUTKE {D}KRSE PSESHLE	LOOP C; G of CLGSE retraced; {D}: overwritten D/B
+n2.12	651 MTCSE HTCSE NCUTCTRS NMRE	LOOP C
+n2.13	99.845 ZUNEPLSE NCRSE AO[K|R]TSE N S[K|R]SE N[B|R]SE	LOOP C; B retraced; dotted mark above the following S
+n2.14	NSREONSE PUTSE WLD NCBE (3 XORL)	boundary line between loops C and D runs directly under this line (most likely bottom of loop C); PUTSE U may be V; (3 XORL) partly in smudge
+n2.15	#NMSE NRSE 1N[2|R]NTRLERCB[R|N]NSE NTS[R|A]CR[S|O]NE	LOOP D (lines n2.15-n2.18); # = blot at start; CR[S|O]NE: small raised glyph
+n2.16	LSPNSE N GSPSE MKSE [R|K]BSE NCBE A[U|V] XL'R	LOOP D; NCBEAU in toner smudge; apostrophe-like tick before final R
+n2.17	HM CRE N MRE NCBE	LOOP D; bottom boundary of loop D runs just under this line
+n2.18	1/2 MUNDDLSE	LOOP D; written at right, level with n2.17/n2.19, sitting on loop D bottom line
+n2.19	D-W-M[I|/][Y|4] [M|H][P|R]L XDRLX	small separate LOOP E enclosing only this line; bottom of page

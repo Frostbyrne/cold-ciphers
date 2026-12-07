@@ -1,0 +1,5 @@
+real offset1 (distinct,tail,max,chi13): (20, 46, 23, 16.73170731707317)
+distinct shuffled mean 20.86 P(shuf<=real) 0.1331 P(shuf>=real) 0.99655
+tail shuffled mean 43.44 P(shuf<=real) 0.6815 P(shuf>=real) 0.3678
+max shuffled mean 20.95 P(shuf<=real) 0.90755 P(shuf>=real) 0.19105
+chi13 shuffled mean 17.06 P(shuf<=real) 0.5112 P(shuf>=real) 0.49155

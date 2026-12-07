@@ -1,5 +1,39 @@
 # cold-ciphers
 
-Rigorous, reproducible work on lesser-studied unbroken ciphertexts: the D'Agapeyeff cipher (1939), the Ricky McCormick notes (1999), the Tamam Shud / Somerton Man code, and the Shugborough inscription.
+**Rigorous, reproducible tests and machine-readable corpora for four lesser-studied unbroken ciphertexts:** the Ricky McCormick notes (FBI, 1999), the Tamam Shud / Somerton Man code (1948), the D'Agapeyeff cipher (1939) and the Shugborough inscription.
 
-Work in progress. Every claim comes with code, a null model, and a p-value. Negative results are reported as such.
+Write-up: **https://frostbyrne.github.io/cold-ciphers/**
+
+No decipherment is claimed. Every claim below comes with code, a null model and a power calibration. Negative results are reported as such.
+
+## Headline results
+
+- **McCormick notes: first line-aligned machine-readable transcription with per-glyph uncertainty** (`data/mccormick_consensus.json` / `.tsv`).
+  - 848 glyph slots, 49 flagged uncertain.
+  - Two blind independent readers agree on 96.2% of characters; every disagreement was then adjudicated.
+- **McCormick: simple substitution of English is rejected.** A calibrated solver recovers encrypted held-out English 10/10 at the same length, yet scores the notes far outside the English range. The text is hyper-repetitive and depleted in A/I/O/U.
+- **Tamam Shud: initial-letter source search over ~4.4 billion words of Project Gutenberg English**, with planted positive controls and permutation controls. No line matches any source beyond chance, and near-matches occur at the predicted chance rate.
+- **Tamam Shud: power analysis.** Order-based initialism tests have only ~10–15% power at the code's line lengths. An exact source match of 10 or more letters would be decisive in a corpus of 3 billion words.
+- **D'Agapeyeff: replication plus two new negative results.**
+  - Replication: one-to-one Polybius substitution of English, French or German, with any transposition, is rejected (p≈2×10⁻⁴ for English).
+  - New: the "English-like" offset-1 pairing is a shuffling artifact.
+  - New: row and column digits are dependent (p<5×10⁻⁵), which excludes separate-stream fractionation.
+- **Shugborough: OUOSVAVV is non-identifiable from internal evidence.** There are 0 matches in 13.4 M Latin words and roughly 10²² consistent 8-word expansions.
+
+## Layout
+
+```
+data/      ciphertexts, transcriptions (CC0), variant-aware Tamam Shud corpus, quadgram table
+src/       all analysis code (Python + C)
+results/   JSON/TXT outputs of every test
+docs/      GitHub Pages write-up
+.github/   Actions workflow for the 52-shard Gutenberg search
+```
+
+## Reproduce
+
+See the "Reproduce" section of the write-up (`docs/index.md`). Heavy compute (the Gutenberg search) runs on GitHub Actions: `gh workflow run tamam_search.yml`, then `python3 src/ts_aggregate.py <artifact_dir>`.
+
+## Licence and citation
+
+The code is MIT; data and transcriptions are CC0. See `CITATION.cff`. Corrections are welcome as issues, especially re-readings of glyphs in the McCormick transcription.

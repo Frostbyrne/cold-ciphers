@@ -1,0 +1,68 @@
+{
+ "collision_prob": 0.07145094273820427,
+ "H2_bits": 3.8069031431176006,
+ "lines": {
+  "WRGOABABD": {
+   "E_hits_k0_per_1e9_words": 0.0013814610994175758,
+   "E_hits_k1_per_1e9_words": 0.29913793767293817,
+   "E_hits_k2_per_1e9_words": 27.422913414909264,
+   "E_hits_k3_per_1e9_words": 1397.173598334516
+  },
+  "MRGOABABD": {
+   "E_hits_k0_per_1e9_words": 0.0008871891077115274,
+   "E_hits_k1_per_1e9_words": 0.19906465707328463,
+   "E_hits_k2_per_1e9_words": 19.026409158532246,
+   "E_hits_k3_per_1e9_words": 1016.8450590175408
+  },
+  "MLIAOI": {
+   "E_hits_k0_per_1e9_words": 40.35824287247692,
+   "E_hits_k1_per_1e9_words": 4349.856246009846,
+   "E_hits_k2_per_1e9_words": 186895.45188989618,
+   "E_hits_k3_per_1e9_words": 4139107.573948711
+  },
+  "MLIAOL": {
+   "E_hits_k0_per_1e9_words": 16.01733008298142,
+   "E_hits_k1_per_1e9_words": 2076.831067397135,
+   "E_hits_k2_per_1e9_words": 107252.78514137882,
+   "E_hits_k3_per_1e9_words": 2822513.2998070805
+  },
+  "WTBIMPANETP": {
+   "E_hits_k0_per_1e9_words": 9.63662908763815e-06,
+   "E_hits_k1_per_1e9_words": 0.00237840557147847,
+   "E_hits_k2_per_1e9_words": 0.25612611829293586,
+   "E_hits_k3_per_1e9_words": 15.854924056690653
+  },
+  "MTBIMPANETP": {
+   "E_hits_k0_per_1e9_words": 6.18874636803969e-06,
+   "E_hits_k1_per_1e9_words": 0.001575953862914295,
+   "E_hits_k2_per_1e9_words": 0.1758270251929869,
+   "E_hits_k3_per_1e9_words": 11.323458181926998
+  },
+  "MLIABOAIAQC": {
+   "E_hits_k0_per_1e9_words": 2.1728123710515422e-06,
+   "E_hits_k1_per_1e9_words": 0.001240643513298614,
+   "E_hits_k2_per_1e9_words": 0.17572855897343195,
+   "E_hits_k3_per_1e9_words": 12.233912858440386
+  },
+  "MLIABDAIAQC": {
+   "E_hits_k0_per_1e9_words": 1.1311001698689712e-06,
+   "E_hits_k1_per_1e9_words": 0.0006634420355368769,
+   "E_hits_k2_per_1e9_words": 0.10124890091637051,
+   "E_hits_k3_per_1e9_words": 7.636775511783023
+  },
+  "MLIABOXAIAQC": {
+   "E_hits_k0_per_1e9_words": 7.89199954957949e-10,
+   "E_hits_k1_per_1e9_words": 2.6226445951361993e-06,
+   "E_hits_k2_per_1e9_words": 0.0013040202948636052,
+   "E_hits_k3_per_1e9_words": 0.18010828298126638
+  },
+  "ITTMTSAMSTGAB": {
+   "E_hits_k0_per_1e9_words": 4.493307319001359e-06,
+   "E_hits_k1_per_1e9_words": 0.000862831147863766,
+   "E_hits_k2_per_1e9_words": 0.07209714255876616,
+   "E_hits_k3_per_1e9_words": 3.50866529969147
+  }
+ },
+ "Lstar_exact_alpha0.01_W5e+06": 7.612859069233078,
+ "Lstar_exact_alpha0.01_W3e+09": 10.015009605224508
+}

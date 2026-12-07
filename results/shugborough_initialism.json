@@ -1,0 +1,14 @@
+{
+ "n_words": 13355296,
+ "exact": 0,
+ "expected_exact_indep": 0.0009165884879881312,
+ "one_mismatch": 0,
+ "exact_examples": [],
+ "one_mismatch_examples": [],
+ "H_word_unigram": 13.522199903488993,
+ "H_word_bigram": 13.11669306583918,
+ "H_initial_unigram": 4.028186500454913,
+ "H_initial_bigram": 4.019506995107575,
+ "log10_expansions_unigram": 22.863862508393026,
+ "log10_expansions_bigram": 21.90820706741412
+}

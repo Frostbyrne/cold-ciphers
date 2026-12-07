@@ -1,0 +1,5274 @@
+{
+ "title": "Ricky McCormick encrypted notes - consensus transcription v1 (cold-ciphers)",
+ "images": [
+  "https://commons.wikimedia.org/wiki/File:Ricky_McCormick_note_1.jpg",
+  "https://commons.wikimedia.org/wiki/File:Ricky_McCormick_note_2.jpg"
+ ],
+ "license": "CC0-1.0 for the transcription; images are US-government public domain (FBI)",
+ "method": "Two independent blind readers (no access to prior transcriptions), adjudicated by a third pass on 2x-6x crops. Agreement column = matching characters between the two blind readers' first-choice readings.",
+ "notation": {
+  "[X|Y]": "uncertain glyph, X preferred",
+  "{X}": "struck/overwritten glyph",
+  "#": "blot",
+  "?": "illegible"
+ },
+ "lines": [
+  {
+   "id": "n1.00",
+   "text": "P1",
+   "region": "page-mark",
+   "reader_agreement": {
+    "matching": 2,
+    "length": 2
+   },
+   "notes": "circled page number top right",
+   "first_choice": "P1",
+   "slots": [
+    {
+     "alts": [
+      "P"
+     ]
+    },
+    {
+     "alts": [
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n1.01",
+   "text": "(MND MK NE[A|M] RSE-N-S{M|A}KNARE)",
+   "region": "note1",
+   "reader_agreement": {
+    "matching": 21,
+    "length": 24
+   },
+   "notes": "struck glyph between S and K",
+   "first_choice": "(MND MK NEA RSE-N-SMKNARE)",
+   "slots": [
+    {
+     "alts": [
+      "("
+     ]
+    },
+    {
+     "alts": [
+      "M"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "D"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "M"
+     ]
+    },
+    {
+     "alts": [
+      "K"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "A",
+      "M"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "-"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "-"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "M",
+      "A"
+     ],
+     "struck": true,
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "K"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "A"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      ")"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n1.01m",
+   "text": "(ACSM)",
+   "region": "note1-margin",
+   "reader_agreement": {
+    "matching": 5,
+    "length": 7
+   },
+   "notes": "first glyph after paren overwritten; paren doubled at end",
+   "first_choice": "(ACSM)",
+   "slots": [
+    {
+     "alts": [
+      "("
+     ]
+    },
+    {
+     "alts": [
+      "A"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "M"
+     ]
+    },
+    {
+     "alts": [
+      ")"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n1.02",
+   "text": "#TFRNENP[I|L]NSENP[R|B]SERCB[B|R]NSENPRSE INC",
+   "region": "note1",
+   "reader_agreement": {
+    "matching": 30,
+    "length": 32
+   },
+   "notes": "leading blot",
+   "first_choice": "#TFRNENPINSENPRSERCBBNSENPRSE INC",
+   "slots": [
+    {
+     "alts": [
+      "#"
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "F"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "P"
+     ]
+    },
+    {
+     "alts": [
+      "I",
+      "L"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "P"
+     ]
+    },
+    {
+     "alts": [
+      "R",
+      "B"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "B"
+     ]
+    },
+    {
+     "alts": [
+      "B",
+      "R"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "P"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "I"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n1.03",
+   "text": "PRSE NM[R|A]SE [B|8|O]PRE[H|T]LDWLDNCBE(TFXL[E|I] TCXL NCBE)",
+   "region": "note1",
+   "reader_agreement": {
+    "matching": 36,
+    "length": 38
+   },
+   "notes": "glyph before PRE heavily overwritten",
+   "first_choice": "PRSE NMRSE BPREHLDWLDNCBE(TFXLE TCXL NCBE)",
+   "slots": [
+    {
+     "alts": [
+      "P"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "M"
+     ]
+    },
+    {
+     "alts": [
+      "R",
+      "A"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "B",
+      "8",
+      "O"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "P"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "H",
+      "T"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "D"
+     ]
+    },
+    {
+     "alts": [
+      "W"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "D"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "B"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "("
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "F"
+     ]
+    },
+    {
+     "alts": [
+      "X"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "E",
+      "I"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "X"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "B"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      ")"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n1.04",
+   "text": "AL-{P}RPPIT XLYPPIY NCBE MGKSE WLDRCBRNSE PRSE",
+   "region": "note1",
+   "reader_agreement": {
+    "matching": 39,
+    "length": 39
+   },
+   "notes": "",
+   "first_choice": "AL-PRPPIT XLYPPIY NCBE MGKSE WLDRCBRNSE PRSE",
+   "slots": [
+    {
+     "alts": [
+      "A"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "-"
+     ]
+    },
+    {
+     "alts": [
+      "P"
+     ],
+     "struck": true,
+     "uncertain": false
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "P"
+     ]
+    },
+    {
+     "alts": [
+      "P"
+     ]
+    },
+    {
+     "alts": [
+      "I"
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "X"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "Y"
+     ]
+    },
+    {
+     "alts": [
+      "P"
+     ]
+    },
+    {
+     "alts": [
+      "P"
+     ]
+    },
+    {
+     "alts": [
+      "I"
+     ]
+    },
+    {
+     "alts": [
+      "Y"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "B"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "M"
+     ]
+    },
+    {
+     "alts": [
+      "G"
+     ]
+    },
+    {
+     "alts": [
+      "K"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "W"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "D"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "B"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "P"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n1.05",
+   "text": "WLDRCBRNSE N.T O[S|6]NE[N|#]TKSE-CR[S|6]LE-C[I|Z]TRSE WLDNCBE",
+   "region": "note1",
+   "reader_agreement": {
+    "matching": 40,
+    "length": 42
+   },
+   "notes": "overwriting in NE?TKSE and CITRSE",
+   "first_choice": "WLDRCBRNSE N.T OSNENTKSE-CRSLE-CITRSE WLDNCBE",
+   "slots": [
+    {
+     "alts": [
+      "W"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "D"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "B"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "."
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "O"
+     ]
+    },
+    {
+     "alts": [
+      "S",
+      "6"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "N",
+      "#"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "K"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "-"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "S",
+      "6"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "-"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "I",
+      "Z"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "W"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "D"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "B"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n1.06",
+   "text": "ALWLDNCBET[S|E]MELRSERLSENRGLSNEAS N WLDNCBE",
+   "region": "note1",
+   "reader_agreement": {
+    "matching": 38,
+    "length": 38
+   },
+   "notes": "",
+   "first_choice": "ALWLDNCBETSMELRSERLSENRGLSNEAS N WLDNCBE",
+   "slots": [
+    {
+     "alts": [
+      "A"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "W"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "D"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "B"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "S",
+      "E"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "M"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "G"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "A"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "W"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "D"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "B"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n1.07",
+   "text": "(NOPFSE NLSRE NCBE)NTE GDDMNSENCURERCBRNE",
+   "region": "note1",
+   "reader_agreement": {
+    "matching": 38,
+    "length": 38
+   },
+   "notes": "",
+   "first_choice": "(NOPFSE NLSRE NCBE)NTE GDDMNSENCURERCBRNE",
+   "slots": [
+    {
+     "alts": [
+      "("
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "O"
+     ]
+    },
+    {
+     "alts": [
+      "P"
+     ]
+    },
+    {
+     "alts": [
+      "F"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "B"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      ")"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "G"
+     ]
+    },
+    {
+     "alts": [
+      "D"
+     ]
+    },
+    {
+     "alts": [
+      "D"
+     ]
+    },
+    {
+     "alts": [
+      "M"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "U"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "B"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n1.08",
+   "text": "(TENE TFRNE NCB[R|P]TSE NCBE ING)",
+   "region": "note1",
+   "reader_agreement": {
+    "matching": 25,
+    "length": 25
+   },
+   "notes": "",
+   "first_choice": "(TENE TFRNE NCBRTSE NCBE ING)",
+   "slots": [
+    {
+     "alts": [
+      "("
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "F"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "B"
+     ]
+    },
+    {
+     "alts": [
+      "R",
+      "P"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "B"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "I"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "G"
+     ]
+    },
+    {
+     "alts": [
+      ")"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n1.09",
+   "text": "(FLRSE PRSE ONDE 71 NCBE)",
+   "region": "note1",
+   "reader_agreement": {
+    "matching": 21,
+    "length": 21
+   },
+   "notes": "",
+   "first_choice": "(FLRSE PRSE ONDE 71 NCBE)",
+   "slots": [
+    {
+     "alts": [
+      "("
+     ]
+    },
+    {
+     "alts": [
+      "F"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "P"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "O"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "D"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "7"
+     ]
+    },
+    {
+     "alts": [
+      "1"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "B"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      ")"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n1.10",
+   "text": "(CDNSE PRSE ONS[B|D]E 74 NCBE)",
+   "region": "note1",
+   "reader_agreement": {
+    "matching": 22,
+    "length": 22
+   },
+   "notes": "B overwritten",
+   "first_choice": "(CDNSE PRSE ONSBE 74 NCBE)",
+   "slots": [
+    {
+     "alts": [
+      "("
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "D"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "P"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "O"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "B",
+      "D"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "7"
+     ]
+    },
+    {
+     "alts": [
+      "4"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "B"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      ")"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n1.11",
+   "text": "(PR[T|7|F]SE PRSE ONREDE 75 NCBE)",
+   "region": "note1",
+   "reader_agreement": {
+    "matching": 23,
+    "length": 23
+   },
+   "notes": "",
+   "first_choice": "(PRTSE PRSE ONREDE 75 NCBE)",
+   "slots": [
+    {
+     "alts": [
+      "("
+     ]
+    },
+    {
+     "alts": [
+      "P"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "T",
+      "7",
+      "F"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "P"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "O"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "D"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "7"
+     ]
+    },
+    {
+     "alts": [
+      "5"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "B"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      ")"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n1.12",
+   "text": "(TF NRCMSP SOLEMRDELUSE TOTE WLD N WLDNCBE)",
+   "region": "note1",
+   "reader_agreement": {
+    "matching": 37,
+    "length": 37
+   },
+   "notes": "",
+   "first_choice": "(TF NRCMSP SOLEMRDELUSE TOTE WLD N WLDNCBE)",
+   "slots": [
+    {
+     "alts": [
+      "("
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "F"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "M"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "P"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "O"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "M"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "D"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "U"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "O"
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "W"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "D"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "W"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "D"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "B"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      ")"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n1.13",
+   "text": "<194 WLD'S NCBE) (TRFX[L|C][)|>|7]",
+   "region": "note1",
+   "reader_agreement": {
+    "matching": 20,
+    "length": 21
+   },
+   "notes": "opens with angle bracket",
+   "first_choice": "<194 WLD'S NCBE) (TRFXL)",
+   "slots": [
+    {
+     "alts": [
+      "<"
+     ]
+    },
+    {
+     "alts": [
+      "1"
+     ]
+    },
+    {
+     "alts": [
+      "9"
+     ]
+    },
+    {
+     "alts": [
+      "4"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "W"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "D"
+     ]
+    },
+    {
+     "alts": [
+      "'"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "B"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      ")"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "("
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "F"
+     ]
+    },
+    {
+     "alts": [
+      "X"
+     ]
+    },
+    {
+     "alts": [
+      "L",
+      "C"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      ")",
+      ">",
+      "7"
+     ],
+     "uncertain": true
+    }
+   ]
+  },
+  {
+   "id": "n2.01",
+   "text": "A[L|K]PNTE GLSE-SE ERTE",
+   "region": "note2-loopA",
+   "reader_agreement": {
+    "matching": 17,
+    "length": 17
+   },
+   "notes": "",
+   "first_choice": "ALPNTE GLSE-SE ERTE",
+   "slots": [
+    {
+     "alts": [
+      "A"
+     ]
+    },
+    {
+     "alts": [
+      "L",
+      "K"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "P"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "G"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "-"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n2.02",
+   "text": "VLSE MTSE-CTSE-L[U|W]SE-FRTSE",
+   "region": "note2-loopA",
+   "reader_agreement": {
+    "matching": 24,
+    "length": 24
+   },
+   "notes": "",
+   "first_choice": "VLSE MTSE-CTSE-LUSE-FRTSE",
+   "slots": [
+    {
+     "alts": [
+      "V"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "M"
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "-"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "-"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "U",
+      "W"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "-"
+     ]
+    },
+    {
+     "alts": [
+      "F"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n2.03",
+   "text": "PNRTRSE ON[P|D]RSE WLD NCBE",
+   "region": "note2-loopA",
+   "reader_agreement": {
+    "matching": 19,
+    "length": 20
+   },
+   "notes": "",
+   "first_choice": "PNRTRSE ONPRSE WLD NCBE",
+   "slots": [
+    {
+     "alts": [
+      "P"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "O"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "P",
+      "D"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "W"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "D"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "B"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n2.04",
+   "text": "N WLDXLRCMSP NEWLD STS {M}E XL",
+   "region": "note2-loopA",
+   "reader_agreement": {
+    "matching": 23,
+    "length": 23
+   },
+   "notes": "toner smudge right side",
+   "first_choice": "N WLDXLRCMSP NEWLD STS ME XL",
+   "slots": [
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "W"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "D"
+     ]
+    },
+    {
+     "alts": [
+      "X"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "M"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "P"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "W"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "D"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "M"
+     ],
+     "struck": true,
+     "uncertain": false
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "X"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n2.05",
+   "text": "[D|B][U|V]LMT 6TUNSE NCBEX[L|C]",
+   "region": "note2-loopA",
+   "reader_agreement": {
+    "matching": 16,
+    "length": 17
+   },
+   "notes": "smudge at end",
+   "first_choice": "DULMT 6TUNSE NCBEXL",
+   "slots": [
+    {
+     "alts": [
+      "D",
+      "B"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "U",
+      "V"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "M"
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "6"
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "U"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "B"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "X"
+     ]
+    },
+    {
+     "alts": [
+      "L",
+      "C"
+     ],
+     "uncertain": true
+    }
+   ]
+  },
+  {
+   "id": "n2.06",
+   "text": "(MUNSAR[S|6]TEN MUNARSE)",
+   "region": "note2-loopB",
+   "reader_agreement": {
+    "matching": 19,
+    "length": 19
+   },
+   "notes": "stroke joins loop A to this paren",
+   "first_choice": "(MUNSARSTEN MUNARSE)",
+   "slots": [
+    {
+     "alts": [
+      "("
+     ]
+    },
+    {
+     "alts": [
+      "M"
+     ]
+    },
+    {
+     "alts": [
+      "U"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "A"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "S",
+      "6"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "M"
+     ]
+    },
+    {
+     "alts": [
+      "U"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "A"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      ")"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n2.07",
+   "text": "KLSE-L[R|K]STE-TRSE-T[R|H][S|6]E-MKSE N-MKSE",
+   "region": "note2-loopB",
+   "reader_agreement": {
+    "matching": 30,
+    "length": 31
+   },
+   "notes": "",
+   "first_choice": "KLSE-LRSTE-TRSE-TRSE-MKSE N-MKSE",
+   "slots": [
+    {
+     "alts": [
+      "K"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "-"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "R",
+      "K"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "-"
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "-"
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "R",
+      "H"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "S",
+      "6"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "-"
+     ]
+    },
+    {
+     "alts": [
+      "M"
+     ]
+    },
+    {
+     "alts": [
+      "K"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "-"
+     ]
+    },
+    {
+     "alts": [
+      "M"
+     ]
+    },
+    {
+     "alts": [
+      "K"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n2.08",
+   "text": "(SAE[O|6]NSE SE NM[R|B]SE)",
+   "region": "note2-loopB",
+   "reader_agreement": {
+    "matching": 15,
+    "length": 16
+   },
+   "notes": "sits on loop line",
+   "first_choice": "(SAEONSE SE NMRSE)",
+   "slots": [
+    {
+     "alts": [
+      "("
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "A"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "O",
+      "6"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "M"
+     ]
+    },
+    {
+     "alts": [
+      "R",
+      "B"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      ")"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n2.09",
+   "text": "NMNRCBRNSE PTE 2[A|N|P]TE WSR[C|E]B[R|K]?SE",
+   "region": "note2-loopC",
+   "reader_agreement": {
+    "matching": 22,
+    "length": 26
+   },
+   "notes": "end of line under smudge; glyph count uncertain",
+   "first_choice": "NMNRCBRNSE PTE 2ATE WSRCBR?SE",
+   "slots": [
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "M"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "B"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "P"
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "2"
+     ]
+    },
+    {
+     "alts": [
+      "A",
+      "N",
+      "P"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "W"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "C",
+      "E"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "B"
+     ]
+    },
+    {
+     "alts": [
+      "R",
+      "K"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "?"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n2.10",
+   "text": "86 MLSE 74 SPRKSE 29{K}ENO[S|B|8]OLE 17[5|S]R[T|7]RSE",
+   "region": "note2-loopC",
+   "reader_agreement": {
+    "matching": 30,
+    "length": 32
+   },
+   "notes": "smudge",
+   "first_choice": "86 MLSE 74 SPRKSE 29KENOSOLE 175RTRSE",
+   "slots": [
+    {
+     "alts": [
+      "8"
+     ]
+    },
+    {
+     "alts": [
+      "6"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "M"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "7"
+     ]
+    },
+    {
+     "alts": [
+      "4"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "P"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "K"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "2"
+     ]
+    },
+    {
+     "alts": [
+      "9"
+     ]
+    },
+    {
+     "alts": [
+      "K"
+     ],
+     "struck": true,
+     "uncertain": false
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "O"
+     ]
+    },
+    {
+     "alts": [
+      "S",
+      "B",
+      "8"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "O"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "1"
+     ]
+    },
+    {
+     "alts": [
+      "7"
+     ]
+    },
+    {
+     "alts": [
+      "5",
+      "S"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "T",
+      "7"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n2.11",
+   "text": "35 6LE CLGSE [J|N]UNUTKE [D|B]KRSE PSESHLE",
+   "region": "note2-loopC",
+   "reader_agreement": {
+    "matching": 27,
+    "length": 29
+   },
+   "notes": "",
+   "first_choice": "35 6LE CLGSE JUNUTKE DKRSE PSESHLE",
+   "slots": [
+    {
+     "alts": [
+      "3"
+     ]
+    },
+    {
+     "alts": [
+      "5"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "6"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "G"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "J",
+      "N"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "U"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "U"
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "K"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "D",
+      "B"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "K"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "P"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "H"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n2.12",
+   "text": "6[S|5]1 MTCSE HTCSE NCUTCTRS NMRE",
+   "region": "note2-loopC",
+   "reader_agreement": {
+    "matching": 24,
+    "length": 25
+   },
+   "notes": "",
+   "first_choice": "6S1 MTCSE HTCSE NCUTCTRS NMRE",
+   "slots": [
+    {
+     "alts": [
+      "6"
+     ]
+    },
+    {
+     "alts": [
+      "S",
+      "5"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "1"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "M"
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "H"
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "U"
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "M"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n2.13",
+   "text": "99.845 ZUNEPLSENCRSEAORTSENSRSENBSE",
+   "region": "note2-loopC",
+   "reader_agreement": {
+    "matching": 32,
+    "length": 34
+   },
+   "notes": "B overwritten",
+   "first_choice": "99.845 ZUNEPLSENCRSEAORTSENSRSENBSE",
+   "slots": [
+    {
+     "alts": [
+      "9"
+     ]
+    },
+    {
+     "alts": [
+      "9"
+     ]
+    },
+    {
+     "alts": [
+      "."
+     ]
+    },
+    {
+     "alts": [
+      "8"
+     ]
+    },
+    {
+     "alts": [
+      "4"
+     ]
+    },
+    {
+     "alts": [
+      "5"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "Z"
+     ]
+    },
+    {
+     "alts": [
+      "U"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "P"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "A"
+     ]
+    },
+    {
+     "alts": [
+      "O"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "B"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n2.14",
+   "text": "NSREONSE P[U|V]TSE WLDNCBE (3XORL)",
+   "region": "note2-loopC/D-boundary",
+   "reader_agreement": {
+    "matching": 26,
+    "length": 27
+   },
+   "notes": "",
+   "first_choice": "NSREONSE PUTSE WLDNCBE (3XORL)",
+   "slots": [
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "O"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "P"
+     ]
+    },
+    {
+     "alts": [
+      "U",
+      "V"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "W"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "D"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "B"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "("
+     ]
+    },
+    {
+     "alts": [
+      "3"
+     ]
+    },
+    {
+     "alts": [
+      "X"
+     ]
+    },
+    {
+     "alts": [
+      "O"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      ")"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n2.15",
+   "text": "#NMSE NRSE [I|1]N2NTRLERCBRNSE NTSRCR[S|6]NE",
+   "region": "note2-loopD",
+   "reader_agreement": {
+    "matching": 31,
+    "length": 33
+   },
+   "notes": "raised small glyph before NE",
+   "first_choice": "#NMSE NRSE IN2NTRLERCBRNSE NTSRCRSNE",
+   "slots": [
+    {
+     "alts": [
+      "#"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "M"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "I",
+      "1"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "2"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "B"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "T"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "S",
+      "6"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n2.16",
+   "text": "LSPNSENGSPSE MKSE[R|K]BSENCBE A[V|U] XLR",
+   "region": "note2-loopD",
+   "reader_agreement": {
+    "matching": 28,
+    "length": 30
+   },
+   "notes": "possible apostrophe in XL'R",
+   "first_choice": "LSPNSENGSPSE MKSERBSENCBE AV XLR",
+   "slots": [
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "P"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "G"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "P"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "M"
+     ]
+    },
+    {
+     "alts": [
+      "K"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "R",
+      "K"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "B"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "B"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "A"
+     ]
+    },
+    {
+     "alts": [
+      "V",
+      "U"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "X"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n2.17",
+   "text": "HMCRENMRENCBE",
+   "region": "note2-loopD",
+   "reader_agreement": {
+    "matching": 13,
+    "length": 13
+   },
+   "notes": "",
+   "first_choice": "HMCRENMRENCBE",
+   "slots": [
+    {
+     "alts": [
+      "H"
+     ]
+    },
+    {
+     "alts": [
+      "M"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "M"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "C"
+     ]
+    },
+    {
+     "alts": [
+      "B"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n2.18",
+   "text": "1/2 MUNDDLSE",
+   "region": "note2-loopD",
+   "reader_agreement": {
+    "matching": 11,
+    "length": 11
+   },
+   "notes": "",
+   "first_choice": "1/2 MUNDDLSE",
+   "slots": [
+    {
+     "alts": [
+      "1"
+     ]
+    },
+    {
+     "alts": [
+      "/"
+     ]
+    },
+    {
+     "alts": [
+      "2"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "M"
+     ]
+    },
+    {
+     "alts": [
+      "U"
+     ]
+    },
+    {
+     "alts": [
+      "N"
+     ]
+    },
+    {
+     "alts": [
+      "D"
+     ]
+    },
+    {
+     "alts": [
+      "D"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "S"
+     ]
+    },
+    {
+     "alts": [
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n2.19",
+   "text": "D-W-M[I|/][Y|4] [M|H][P|R]L XDRLX",
+   "region": "note2-loopE",
+   "reader_agreement": {
+    "matching": 15,
+    "length": 15
+   },
+   "notes": "small separate loop",
+   "first_choice": "D-W-MIY MPL XDRLX",
+   "slots": [
+    {
+     "alts": [
+      "D"
+     ]
+    },
+    {
+     "alts": [
+      "-"
+     ]
+    },
+    {
+     "alts": [
+      "W"
+     ]
+    },
+    {
+     "alts": [
+      "-"
+     ]
+    },
+    {
+     "alts": [
+      "M"
+     ]
+    },
+    {
+     "alts": [
+      "I",
+      "/"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "Y",
+      "4"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "M",
+      "H"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "P",
+      "R"
+     ],
+     "uncertain": true
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      " "
+     ]
+    },
+    {
+     "alts": [
+      "X"
+     ]
+    },
+    {
+     "alts": [
+      "D"
+     ]
+    },
+    {
+     "alts": [
+      "R"
+     ]
+    },
+    {
+     "alts": [
+      "L"
+     ]
+    },
+    {
+     "alts": [
+      "X"
+     ]
+    }
+   ]
+  }
+ ]
+}
