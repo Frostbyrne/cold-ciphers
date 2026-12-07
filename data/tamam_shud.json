@@ -1,0 +1,10 @@
+{
+ "source": "Pencilled letters on the back of the Rubaiyat copy linked to the Somerton Man (Carl 'Charles' Webb, identified 2022). Transcription variants compiled from Wikipedia (Tamam Shud case), Klaus Schmeh (Cipherbrain 2018), and Derek Abbott's University of Adelaide wiki (Cipher Cross-off List; misreported-facts list). No new readings of the police photograph are claimed here.",
+ "lines": [
+  {"id":"L1","text":"WRGOABABD","variants":["WRGOABABD","MRGOABABD"],"note":"first letter read as W (Wikipedia) or M (Schmeh, Adelaide)"},
+  {"id":"L2","text":"MLIAOI","variants":["MLIAOI","MLIAOL"],"struck":true,"note":"struck through; last glyph I (with strike stroke) or L; often taken as a false start of L4 (MLIAB...)"},
+  {"id":"L3","text":"WTBIMPANETP","variants":["WTBIMPANETP","MTBIMPANETP"],"note":"first letter W or M"},
+  {"id":"L4","text":"MLIABOAIAQC","variants":["MLIABOAIAQC","MLIABDAIAQC","MLIABOXAIAQC"],"note":"an 'x' is written above the O; one source suggests an O could be a D"},
+  {"id":"L5","text":"ITTMTSAMSTGAB","variants":["ITTMTSAMSTGAB"],"note":""}
+ ]
+}

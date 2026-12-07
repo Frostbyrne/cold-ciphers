@@ -1,0 +1,34 @@
+n1.01	P1	circled page mark, top right
+n1.02	(MND MKNEA RSE-N-S{A}KNARE)	N in MND has a dot above; A after NE is heavily inked (overwritten?) but legible; struck glyph after S is a heavy A-like shape with a stroke through it, could be MA/PA
+n1.03	(#A[L|C]SM)	margin; group at right end of line 1; first glyph after "(" is a heavy overwritten scribble; closing ")" doubled/heavy
+n1.04	#TFRNENP[I|L]NSENP[R|B]SERCB[B|R]NSENPRSEINC	leading blot (filled circle); glyph after NP is a slanted stroke with tick
+n1.05	PRSE NMRSE [O|B]PRE[H|T]LDWLDNCBE(TFXLE TCXL NCBE)	glyph before PRE heavy/overwritten round; H written as "+/"
+n1.06	AL-{P}RPPIT XLY PPIY NCBE M[G|E]KSE WLDRCBRNSE PRSE	heavy overwritten P/R after hyphen; "PI" in PPIY underlined
+n1.07	WLDRCBRNSE N.T O[S|6]NE[N|W]TKSE-CR[S|6]LE-C[I|Z]TRSE WLDNCBE	dot between N and T; [N|W] and [I|Z] heavily overwritten
+n1.08	ALWLDNCBET[S|E]MELRSERLSENRGLSNEAS N WLDNCBE	L and D of last WLD heavily overwritten
+n1.09	(NOPFSE NLSRE NCBE)NTE GDDMNSENCURERCBRNE	second D in GDD heavy; RE after CU heavy/overwritten
+n1.10	(TENE TFRNE NCB[R|P]TSENCBE ING)	indented
+n1.11	(FLRSE PRSE ONDE 71 NCBE)	indented
+n1.12	(CDNSE PRSE ONS[B|D]E 74 NCBE)	indented; [B|D] heavily overwritten
+n1.13	(PR[T|7]SE PRSE ONREDE 75 NCBE)	indented; P of second PRSE has a cross-stroke
+n1.14	(TF NRCMSP SOLEMRDELUSE TOTE WLD N WLDNCBE)	
+n1.15	<194 WLD'S NCBE) (TRFX[L|C][>|)]	opens with angle bracket <; closing mark of last group angle/7-like
+n2.01	A[L|K]PNTE GLSE-SE ERTE	loop A (lines n2.01-n2.05 enclosed); second glyph heavy/overwritten
+n2.02	VLSE MTSE-CTSE-L[U|W]SE-FRTSE	loop A; "LU" could be a single W with detached lead stroke
+n2.03	PNRTRSE ONPRSE WLD NCBE	loop A; first R heavy
+n2.04	N WLDXLRCMSP NEWLD STS {M}E XL	loop A; M before E struck/heavy, in smudged area
+n2.05	B[U|V]LMT 6TUNSE NCBEX[L|C]	loop A; indented; end in heavy smudge
+n2.06	(MUNSAR[S|6]TEN MUNARSE)	loop B (n2.06-n2.07); connector line from loop A bottom joins near closing ")"
+n2.07	KLSE-L[K|R]STE-TRSE-T[R|H][S|6]E-MKSE [N|U]-MKSE	loop B; last group in smudged area
+n2.08	(SAE[6|O]NSE SE NM[R|B]SE)	sits on bottom line of loop B (underlined by it); [6|O] small raised
+n2.09	NMNRCB[R|B]NSEPTE 2[N|A]TEWSREBK#[S|E]E	loop C (n2.09-n2.13); end obscured by smudge, glyph count uncertain
+n2.10	86 MLSE 74 SPRKSE 29{K}ENO[B|8]OLE 175R[T|7]RSE	loop C; K heavy overwritten; end in smudge
+n2.11	35 6LE CLGSE [J|N]UNUTKE [B|D]KRSE PSESHLE	loop C; G and B heavy/overwritten
+n2.12	6[S|5]1 MTCSE HTCSE NCUTCTRS NMRE	loop C
+n2.13	99.845 ZUNEPLSENCRSEAORTSENSRSEN[B|D]SE	loop C; possible point/comma between 4 and 5; [B|D] heavy overwritten; mark above following S
+n2.14	NSREONSE PVTSE WLDNCBE (3XO[R|P]L)	underlined by top line of loop D; (3XORL) heavy/smudged
+n2.15	#NMSE NRSE IN2NTRLERCB[R|M]NSENTSRCR[6|S]NE	loop D (n2.15-n2.16); leading blot; [6|S] small raised
+n2.16	LSPNSENGSPSE MKSE[R|K]BSENCBE AV XLR	loop D; tick between L and R (apostrophe?)
+n2.17	HMCRENMRENCBE	underlined by bottom line of loop D
+n2.18	D-W-M[I|/][Y|4] [M|H][P|R]L XDRLX	enclosed in small separate loop hanging below loop D
+n2.19	1/2 MUNDDLSE	underlined by bottom line of loop D (right side)

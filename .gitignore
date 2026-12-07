@@ -1,0 +1,5 @@
+data/corpus*/
+__pycache__/
+*.o
+bin/
+data/mccormick_lines/

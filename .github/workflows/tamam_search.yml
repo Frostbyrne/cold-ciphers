@@ -1,0 +1,28 @@
+name: tamam-shud-gutenberg-initial-search
+on:
+  workflow_dispatch:
+jobs:
+  shard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install pyarrow==17.0.0
+      - run: gcc -O3 -march=native -o ts_search src/ts_search.c
+      - name: download shard
+        run: |
+          F=$(curl -s https://huggingface.co/api/datasets/manu/project_gutenberg/tree/main/data | python -c "import sys,json;print(sorted(x['path'] for x in json.load(sys.stdin) if x['path'].startswith('data/en-'))[${{ matrix.shard }}])")
+          echo "$F"; curl -sfL --retry 5 -o shard.parquet "https://huggingface.co/datasets/manu/project_gutenberg/resolve/main/$F"
+          ls -la shard.parquet
+      - run: python src/ts_shard.py out ./ts_search --parquet shard.parquet
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ts-shard-${{ matrix.shard }}
+          path: out/
