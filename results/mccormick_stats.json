@@ -222,8 +222,10 @@
  ],
  "repeated_4gram_positions": {
   "obs": 273,
-  "shuffle_mean": 32.436,
-  "p": 0.0004997501249375312
+  "letter_shuffle_mean": 32.436,
+  "english_window_mean": 220.155,
+  "p_english_ge_obs": 0.20189905047476261,
+  "note": "letter shuffles are not a fair null (English also far exceeds them); compare with English windows"
  },
  "profile_vs_english": {
   "obs_sorted": [
@@ -258,33 +260,33 @@
    71.2,
    64.1,
    59.3,
-   55.7,
+   55.6,
    52.2,
    48.7,
-   44.9,
-   40.7,
+   45.0,
+   40.8,
    35.2,
-   29.6,
-   24.8,
+   29.5,
+   24.7,
    21.9,
    19.8,
-   17.9,
+   18.0,
    16.3,
    14.7,
    13.1,
    11.4,
    9.6,
    7.4,
-   4.8,
-   2.0,
+   4.9,
+   1.9,
    0.9,
    0.3,
    0.1
   ],
-  "L1_obs": 213.31066666666666,
-  "L1_sim_mean": 59.907783555555554,
+  "L1_obs": 213.47599999999997,
+  "L1_sim_mean": 59.611955555555554,
   "p": 0.0006664445184938354
  },
- "english_vowel_share_mean": 0.37832588699080155,
+ "english_vowel_share_mean": 0.3784756898817345,
  "p_vowel_share_le_obs": 0.0
 }

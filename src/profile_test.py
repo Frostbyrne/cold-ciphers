@@ -30,11 +30,11 @@ for lang,pat in [('en','data/corpus/*.txt'),('fr','data/corpus_fr/*.txt'),('de',
     txt=corpus(pat); f=Counter(txt); tot=len(txt)
     probs=sorted([v/tot for v in f.values()],reverse=True)+[1e-6]*10
     o=stats(obs,probs); sims=[]
-    for _ in range(30000):
+    for _ in range(100000):
         i=random.randrange(len(txt)-N); sims.append(stats(Counter(txt[i:i+N]).values(),probs))
     res={}
     for k,lower in [('distinct',True),('tail',True),('maxc',True),('chi13',True),('rankLL',True)]:
         res[k]=dict(obs=o[k],sim_mean=sum(s[k] for s in sims)/len(sims),
-                    p_le=sum(s[k]<=o[k] for s in sims)/len(sims))
+                    p_le=(1+sum(s[k]<=o[k] for s in sims))/(1+len(sims)))
     out[lang]=res; print(lang,json.dumps(res,indent=1))
 json.dump(out,open('results/profile_test_off'+str(OFF)+'.json','w'),indent=1)

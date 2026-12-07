@@ -11,14 +11,14 @@ No decipherment is claimed. Every claim below comes with code, a null model and 
 - **McCormick notes: first line-aligned machine-readable transcription with per-glyph uncertainty** (`data/mccormick_consensus.json` / `.tsv`).
   - 848 glyph slots, 49 flagged uncertain.
   - Two blind independent readers agree on 96.2% of characters; every disagreement was then adjudicated.
-- **McCormick: simple substitution of English is rejected.** A calibrated solver recovers encrypted held-out English 10/10 at the same length, yet scores the notes far outside the English range. The text is hyper-repetitive and depleted in A/I/O/U.
+- **McCormick: simple substitution of English is rejected.** A calibrated solver recovers encrypted held-out English 10/10 at the same length, yet scores the notes far outside the English range. The text is strongly depleted in A/I/O/U.
 - **Tamam Shud: initial-letter source search over ~4.4 billion words of Project Gutenberg English**, with planted positive controls and permutation controls. No line matches any source beyond chance, and near-matches occur at the predicted chance rate.
-- **Tamam Shud: power analysis.** Order-based initialism tests have only ~10–15% power at the code's line lengths. An exact source match of 10 or more letters would be decisive in a corpus of 3 billion words.
+- **Tamam Shud: power analysis.** Order-based initialism tests have only ~9–16% power at the code's line lengths. An exact source match of 10 or more letters would be decisive in a corpus of 3 billion words.
 - **D'Agapeyeff: replication plus two new negative results.**
-  - Replication: one-to-one Polybius substitution of English, French or German, with any transposition, is rejected (p≈2×10⁻⁴ for English).
+  - Replication: one-to-one Polybius substitution of English, French or German, with any letter-level transposition, is rejected (p≈2×10⁻⁴ for English).
   - New: the "English-like" offset-1 pairing is a shuffling artifact.
   - New: row and column digits are dependent (p<5×10⁻⁵), which excludes separate-stream fractionation.
-- **Shugborough: OUOSVAVV is non-identifiable from internal evidence.** There are 0 matches in 13.4 M Latin words and roughly 10²² consistent 8-word expansions.
+- **Shugborough: OUOSVAVV is non-identifiable from internal evidence.** The information argument gives roughly 10²² consistent 8-word expansions (from literary Latin).
 
 ## Layout
 

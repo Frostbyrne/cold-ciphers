@@ -27,7 +27,13 @@ def rep(s,n=4):
 r0=rep(letters); random.seed(1); sh=[]
 for _ in range(2000):
     l=list(letters); random.shuffle(l); sh.append(rep(''.join(l)))
-res['repeated_4gram_positions']=dict(obs=r0,shuffle_mean=sum(sh)/len(sh),p=(1+sum(x>=r0 for x in sh))/2001)
+held=''.join(re.sub('[^A-Z]','',open(f,errors='ignore').read().upper()) for f in sorted(glob.glob('data/heldout/*.txt')))
+ew=[]
+for _ in range(2000):
+    i=random.randrange(len(held)-N); ew.append(rep(held[i:i+N]))
+res['repeated_4gram_positions']=dict(obs=r0,letter_shuffle_mean=sum(sh)/len(sh),
+    english_window_mean=sum(ew)/len(ew),p_english_ge_obs=(1+sum(x>=r0 for x in ew))/2001,
+    note='letter shuffles are not a fair null (English also far exceeds them); compare with English windows')
 # English comparison: 1:1 substitution profile test (sorted counts) vs English windows of same length
 def clean(t): return re.sub('[^A-Z]','',t.upper())
 eng=''

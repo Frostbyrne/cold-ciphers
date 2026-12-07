@@ -17,11 +17,11 @@ Code and data: <https://github.com/Frostbyrne/cold-ciphers>. Every number below 
 | Target | Result | Type |
 |---|---|---|
 | **McCormick notes** | First published **line-aligned, machine-readable transcription with per-glyph uncertainty** (848 glyph slots, 49 flagged uncertain). It comes from two independent blind readings, which agree on 96.2% of characters, and was then adjudicated. | New corpus |
-| McCormick notes | **Simple substitution of English is rejected.** A solver that recovers 761-letter encrypted English in 10/10 held-out trials scores far below the English range on the notes. The same holds after removing E or the token-final -SE/-E. The text is massively repetitive (4-gram repeats 8.4× shuffled, p<0.001) and strongly depleted in A/I/O/U (6.3% of letters). A literal consonant skeleton of English is also rejected (p<2×10⁻⁴). | Negative result + characterisation |
+| McCormick notes | **Simple substitution of English is rejected.** A solver that recovers 761-letter encrypted English in 10/10 held-out trials scores far below the English range on the notes. The same holds after removing E or the token-final -SE/-E. The text is strongly depleted in A/I/O/U (6.3% of letters against about 25% in English). A literal consonant skeleton of English is also rejected (p<2×10⁻⁴). | Negative result + characterisation |
 | **Tamam Shud** | **Largest initial-letter source search to date: ~4.4×10⁹ words (Project Gutenberg English, all 52 shards).** No source text matches any line beyond chance. Near-matches occur at exactly the rate the chance model predicts, and planted positive controls are recovered. *(final numbers: see §2)* | Negative result at scale |
-| Tamam Shud | An order-aware initialism test (word-initial n-gram model against letter permutations) has **only 10–15% power** at these line lengths. The letter *order* of the code therefore cannot confirm or refute the initialism hypothesis, and earlier claims that rest on short-sequence statistics should be read with that in mind. | Power analysis |
+| Tamam Shud | An order-aware initialism test (word-initial n-gram model against letter permutations) has **only 9–16% power** at these line lengths. The letter *order* of the code therefore cannot confirm or refute the initialism hypothesis, and earlier claims that rest on short-sequence statistics should be read with that in mind. | Power analysis |
 | **D'Agapeyeff** | Independent replication: the 13 frequent cells are statistically uniform (χ²=8.7, 12 df), and a one-to-one Polybius substitution of English, French or German, with *any* transposition, is rejected (p≈2×10⁻⁴ for English). **New:** the tempting "English-like" profile of the offset-by-one pairing is a pure artifact (shuffled controls reproduce it, all p≥0.13). Row and column digits are dependent (p<5×10⁻⁵), which rules out ciphers that fractionate the row and column coordinate streams separately. | Replication + negative results |
-| **Shugborough** | OUOSVAVV as a Latin initialism: **zero** exact or 1-mismatch occurrences in 13.4 M words of Latin (Latin Library). The information argument puts the number of consistent 8-word expansions at roughly **10²²**. No reading can be singled out by internal evidence; only external documentary evidence can. | Non-identifiability result |
+| **Shugborough** | OUOSVAVV as a Latin initialism: the information argument puts the number of consistent 8-word expansions at roughly **10²²** (from literary Latin; an epigraphic corpus would tighten this). No reading can be singled out by internal evidence; only external documentary evidence can. | Non-identifiability argument |
 
 ---
 
@@ -39,8 +39,9 @@ Code and data: <https://github.com/Frostbyrne/cold-ciphers>. Every number below 
 
 **Statistics** (`results/mccormick_stats.json`):
 - There are 761 letters in 144 tokens. 71% of alphabetic tokens end in E and 41% in SE. NCBE occurs 18 times, WLD 13 times and RCBRNSE 4 times.
-- The vowels A/I/O/U make up 6.3% of letters, against about 20% in English. E alone is 17%.
-- Repeated 4-gram positions: 273, against a mean of 32 for letter shuffles (p<0.001). The text is formulaic and list-like, e.g. three parallel entries `(… PRSE ON…E 71 NCBE)`, `(… 74 NCBE)`, `(… 75 NCBE)`.
+- The vowels A/I/O/U make up 6.3% of letters, against about 25% in English. E alone is 17%.
+- Repeated letter 4-gram positions: 273. That is **typical of ordinary English** of the same length (held-out English windows average 220; P(English ≥ 273) = 0.20), so letter-level repetitiveness is *not* unusual. An earlier draft compared with letter shuffles, an unfair null, and overstated this; it is corrected after an internal review.
+- The formulaic, list-like layout is still visible at token level: NCBE recurs as a terminator, and three entries run in parallel: `(… PRSE ON…E 71 NCBE)`, `(… 74 NCBE)`, `(… 75 NCBE)`.
 
 **Substitution test** (`src/mc_subst_test.py`, `results/mccormick_substitution_test_mono.json`):
 
@@ -54,7 +55,7 @@ The statistic is the best quadgram log₁₀-score per quadgram, found by restar
 | all E removed | 629 | −5.39 | −5.99 | −4.17 / −4.30 |
 | token-final -SE/-E removed | 611 | −5.52 | −6.14 | −4.14 / −4.28 |
 
-In every variant the notes score more than 1 unit per quadgram below the *worst* of 10 encrypted-English controls, which ranged from −4.28 to −4.42 across variants. A one-to-one substitution of ordinary English is excluded for the text as written, with all E removed (Olson's "spacer" idea), and with token-final -SE/-E removed. The "best" decryptions are gibberish (e.g. `LARLYANDSINAILYADSNDTILOW…`).
+In every variant the notes score at least 0.88 units per quadgram below the *worst* of 10 encrypted-English controls: −5.29 against −4.42 as written, −5.39 against −4.30, and −5.52 against −4.28. A one-to-one substitution of ordinary English is excluded for the text as written, with all E removed (Olson's "spacer" idea), and with token-final -SE/-E removed. The "best" decryptions are gibberish (e.g. `LARLYANDSINAILYADSNDTILOW…`).
 
 A many-to-one (homophonic) model is **not** informative here: it fits degenerate fillers (EREETHERE…) that exploit the repetitiveness. We report that test as uninformative rather than as evidence either way.
 
@@ -70,7 +71,7 @@ A many-to-one (homophonic) model is **not** informative here: it fits degenerate
 
 - **Corpus and queries.** Every word of every book in Project Gutenberg English (the `manu/project_gutenberg` en split, 52 shards, run on GitHub Actions) is reduced to its initial letter. Each line variant is then searched for with up to *k* mismatches: k=0 for the 6-letter line, 1 for 9 letters, 2 for 11 letters and 3 for 13 letters.
 - **Controls.** Each line is compared with 100 random permutations of its own letters (same letters, different order).
-- **Positive controls.** These are planted to check that a true source would be found: the opening of *Pride and Prejudice*, exact, and of *Moby-Dick* with 2 letters altered. Both were recovered.
+- **Positive controls.** Two known passages already in the corpus serve as checks that a true source would be found: the first 11 initials of *Pride and Prejudice*, unaltered, and of *Moby-Dick* with 2 letters altered. Both were recovered.
 - **Chance model** (`results/tamam_power.json`). In 3×10⁹ words, a chance *exact* match needs about 10 letters before it is significant at α=0.01. Lines 3–5 (11–13 letters) would therefore be decisively detected if their source were in the corpus.
 
 *Results table: see `results/tamam_gutenberg_search.json`. Summary filled in below once all shards complete.*
@@ -87,16 +88,16 @@ The ciphertext (`data/dagapeyeff.txt`) matches Wikipedia and the jmullo transcri
 
 1. **Replication:**
    - Only 17–18 cells occur, and the 13 frequent ones are uniform (χ²=8.66, 12 df).
-   - Against 100,000 windows of English, French or German, a one-to-one substitution of natural language is rejected by the rare-letter tail (English p=2.2×10⁻⁴, French 1×10⁻⁵, German <1×10⁻⁵) and by top-13 uniformity (English p=4.8×10⁻⁴). These are post-hoc statistics. The tail p survives a Bonferroni correction over the 5 statistics tested (English p≈0.001).
-   - Both substitution and transposition preserve the multiset of counts, so this rejects Polybius + **any** transposition of these languages.
-2. **New negative result: the offset-1 pairing is an artifact.** Reading the digits as (low, high) pairs gives a profile that looks English (no profile test rejects English). But shuffling the pair order and re-reading reproduces that profile (distinct-symbol, tail, max and χ² statistics all have p≥0.13). It is a by-product of the digit marginals, not a signal. (`src/offset_artifact.py`)
+   - Against 100,000 windows of English, French or German, a one-to-one substitution of natural language is rejected by the rare-letter tail (English p=2.2×10⁻⁴, French ≈1×10⁻⁵, German ≤1×10⁻⁵; 100,000 windows each) and by top-13 uniformity (English p=4.8×10⁻⁴). These are post-hoc statistics. The tail p survives a Bonferroni correction over the 5 statistics tested (English p≈0.001). An independent reviewer re-ran the tail statistic with the threshold itself selected post hoc (minimum over thresholds 1–15) and obtained an adjusted p≈4.5×10⁻⁴.
+   - A one-to-one substitution, and any transposition that moves whole letters (cell pairs), preserves the multiset of counts. So this rejects Polybius + letter-level transposition of these languages. A *digit-level* transposition breaks pairs and is not covered by this test, but see point 3: the strong row/column dependence argues against transpositions that separate the coordinates.
+2. **New negative result: the offset-1 pairing is an artifact.** Reading the digits as (low, high) pairs gives a profile that looks English: neither the distinct-symbol count nor the tail statistic rejects English, and only top-13 uniformity reaches nominal p=0.04. But shuffling the pair order and re-reading reproduces that profile (distinct-symbol, tail, max and χ² statistics all have p≥0.13). It is a by-product of the digit marginals, not a signal. (`src/offset_artifact.py`)
 3. **Row/column dependence.** The first and second digits of each pair are strongly dependent (χ²=79.8, permutation p<5×10⁻⁵). That excludes schemes which transpose or fractionate the row-coordinate and column-coordinate streams independently, such as bifid-like schemes with distinct label sets. (`src/digit_independence.py`)
 
 ## 4. Shugborough inscription
 
-OUOSVAVV (with D M below) is very probably a Latin initialism, given the funerary *Dis Manibus* frame. In 13.36 M words of the Latin Library corpus (U=V, I=J), the pattern occurs **0** times exactly and **0** times with one mismatch. The expected exact count under independence is 0.0009.
+OUOSVAVV (with D M below) is very probably a Latin initialism, given the funerary *Dis Manibus* frame. In 13.36 M words of the Latin Library corpus (U=V, I=J), the pattern occurs 0 times exactly and 0 times with one mismatch. That is uninformative: the expected exact count under independence is only 0.0009.
 
-Entropy estimates on held-out text give about 13.1–13.5 bits per word against about 4.0 bits per initial letter. The number of 8-word expansions consistent with the initials is therefore of order 2^(8×9.3) ≈ **10²²**. A plug-in estimate gives the same answer: H(word | initial) = 9.0 bits, about 500 effective word choices per letter, hence ≈10^21.6. Grammar and context cut this down enormously but not to one. Even an implausibly strict 20 admissible words per slot leaves 20⁸ ≈ 2.6×10¹⁰ readings. Any proposed expansion, including Stonor 1951, Massey 2014 and Mitchell et al. 2022, is a hypothesis that needs *external* documentary support. The letters themselves cannot select it. (`src/shug_initialism.py`, `results/shugborough_initialism.json`)
+Entropy estimates on held-out text give about 13.1–13.5 bits per word against about 4.0 bits per initial letter. The number of 8-word expansions consistent with the initials is therefore of order 2^(8×9.3) ≈ **10²²**. A plug-in estimate gives the same answer: H(word | initial) = 9.0 bits, about 500 effective word choices per letter, hence ≈10^21.6. Grammar and context cut this down enormously but not to one. Even an implausibly strict 20 admissible words per slot leaves 20⁸ ≈ 2.6×10¹⁰ readings. The estimate comes from literary Latin and counts word sequences that need not be grammatical. A funerary initialism would follow much narrower epigraphic conventions; an inscription corpus such as EDCS or EDH would give a tighter bound and is a natural next step. Even so, the qualitative conclusion stands: any proposed expansion, including Stonor 1951, Massey 2014 and Mitchell et al. 2022, is a hypothesis that needs *external* documentary support, because eight initials cannot single it out by themselves. (`src/shug_initialism.py`, `results/shugborough_initialism.json`)
 
 ---
 
