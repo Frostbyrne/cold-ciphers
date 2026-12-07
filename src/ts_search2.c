@@ -31,7 +31,7 @@ int main(int argc,char**argv){
         // earlier segments matching exactly at this alignment take precedence (avoid double count)
         int dup=0; for(int u=0;u<t;u++){ if(!memcmp(s+st+segoff[a][u],qs[a]+segoff[a][u],seglen[a][u])){dup=1;break;} } if(dup) continue;
         int m=0,L=ql[a],k=qk[a]; for(int j=0;j<L;j++){ unsigned char ch=s[st+j]; if(ch=='#'){m=99;break;} if(ch!=(unsigned char)qs[a][j]&&++m>k) break; }
-        if(m<=k){ cnt[a][m]++; if(!qc[a]) fprintf(h,"%s\t%ld\t%d\n",qid[a],st,m); }
+        if(m<=k){ cnt[a][m]++; fprintf(h,"%s\t%ld\t%d\n",qid[a],st,m); }
       } }
   }
   fclose(h);
