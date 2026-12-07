@@ -10,5 +10,9 @@
  "H_initial_unigram": 4.028186500454913,
  "H_initial_bigram": 4.019506995107575,
  "log10_expansions_unigram": 22.863862508393026,
- "log10_expansions_bigram": 21.90820706741412
+ "log10_expansions_bigram": 21.90820706741412,
+ "H_word_insample": 13.022677276690516,
+ "H_initial_insample": 4.034961945085544,
+ "H_word_given_initial_insample": 8.98771533160497,
+ "log10_expansions_insample": 21.644575258417134
 }

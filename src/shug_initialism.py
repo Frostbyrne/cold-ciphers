@@ -39,3 +39,15 @@ res.update(H_word_unigram=Hw1,H_word_bigram=Hw2,H_initial_unigram=Hi1,H_initial_
   log10_expansions_unigram=8*(Hw1-Hi1)*math.log10(2), log10_expansions_bigram=8*(Hw2-Hi2)*math.log10(2))
 print(json.dumps(res,indent=1))
 json.dump(res,open('results/shugborough_initialism.json','w'),indent=1)
+
+# Conservative sensitivity check: in-sample (plug-in) unigram entropy of words and of initials,
+# and conditional entropy H(word | initial) directly (= expected log2 #choices per letter).
+cw=Counter(W); N=len(W)
+Hw_in=-sum(v/N*math.log2(v/N) for v in cw.values())
+ci=Counter(w[0] for w in W)
+Hi_in=-sum(v/N*math.log2(v/N) for v in ci.values())
+H_w_given_i=Hw_in-Hi_in   # word determines initial
+res.update(H_word_insample=Hw_in,H_initial_insample=Hi_in,H_word_given_initial_insample=H_w_given_i,
+           log10_expansions_insample=8*H_w_given_i*math.log10(2))
+print('in-sample: H(w)=%.2f H(i)=%.2f H(w|i)=%.2f -> log10 expansions %.1f'%(Hw_in,Hi_in,H_w_given_i,8*H_w_given_i*math.log10(2)))
+json.dump(res,open('results/shugborough_initialism.json','w'),indent=1)

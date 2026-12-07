@@ -96,7 +96,7 @@ The ciphertext (`data/dagapeyeff.txt`) matches Wikipedia and the jmullo transcri
 
 OUOSVAVV (with D M below) is very probably a Latin initialism, given the funerary *Dis Manibus* frame. In 13.36 M words of the Latin Library corpus (U=V, I=J), the pattern occurs **0** times exactly and **0** times with one mismatch. The expected exact count under independence is 0.0009.
 
-Entropy estimates on held-out text give about 13.1–13.5 bits per word against about 4.0 bits per initial letter. The number of 8-word expansions consistent with the initials is therefore of order 2^(8×9.3) ≈ **10²²**. Grammar and context cut this down enormously but not to one. Any proposed expansion, including Stonor 1951, Massey 2014 and Mitchell et al. 2022, is a hypothesis that needs *external* documentary support. The letters themselves cannot select it. (`src/shug_initialism.py`, `results/shugborough_initialism.json`)
+Entropy estimates on held-out text give about 13.1–13.5 bits per word against about 4.0 bits per initial letter. The number of 8-word expansions consistent with the initials is therefore of order 2^(8×9.3) ≈ **10²²**. A plug-in estimate gives the same answer: H(word | initial) = 9.0 bits, about 500 effective word choices per letter, hence ≈10^21.6. Grammar and context cut this down enormously but not to one. Even an implausibly strict 20 admissible words per slot leaves 20⁸ ≈ 2.6×10¹⁰ readings. Any proposed expansion, including Stonor 1951, Massey 2014 and Mitchell et al. 2022, is a hypothesis that needs *external* documentary support. The letters themselves cannot select it. (`src/shug_initialism.py`, `results/shugborough_initialism.json`)
 
 ---
 
