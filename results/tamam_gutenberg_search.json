@@ -1,27 +1,38 @@
 {
- "n_shards": 1,
- "n_docs": 20,
- "n_words": 2954166,
- "doc_ids_seen_in_more_than_one_shard": 0,
- "raw_hits": 29,
- "dedup_hits": 29,
+ "n_shards": 32,
+ "n_docs": 23475,
+ "n_words": 1698711535,
+ "doc_ids_seen_in_more_than_one_shard": 14,
+ "raw_hits": 10007,
+ "dedup_hits": 9773,
  "lines": {
   "L1v0": {
    "query": "WRGOABABD",
    "kmax": 1,
    "hits_by_mismatch": [
     0,
-    0
+    1
    ],
    "control_mean_by_mismatch": [
     0.0,
-    0.0
+    0.43
    ],
    "p_primary": 1.0,
-   "p_secondary": 1.0,
+   "p_secondary": 0.31683168316831684,
    "p_primary_bonferroni": 1,
    "p_secondary_bonferroni": 1,
-   "hits": []
+   "hits": [
+    {
+     "control": false,
+     "qid": "L1v0",
+     "query": "WRGOABABD",
+     "mism": 1,
+     "doc": "8534-8",
+     "word_index": 69855,
+     "match": "we rejoice always or are burdened and bowed down",
+     "context": "contrary to love or no whether we rejoice always or are burdened and bowed down with sorrow whether we have a"
+    }
+   ]
   },
   "L1v1": {
    "query": "MRGOABABD",
@@ -31,8 +42,8 @@
     0
    ],
    "control_mean_by_mismatch": [
-    0.0,
-    0.0
+    0.01,
+    0.38
    ],
    "p_primary": 1.0,
    "p_secondary": 1.0,
@@ -44,31 +55,423 @@
    "query": "MLIAOI",
    "kmax": 0,
    "hits_by_mismatch": [
-    0
+    26
    ],
    "control_mean_by_mismatch": [
-    0.16
+    59.65
    ],
-   "p_primary": 1.0,
-   "p_secondary": 1.0,
+   "p_primary": 0.8712871287128713,
+   "p_secondary": 0.8712871287128713,
    "p_primary_bonferroni": 1,
    "p_secondary_bonferroni": 1,
-   "hits": []
+   "hits": [
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "47263-8",
+     "word_index": 67025,
+     "match": "much land in all of its",
+     "context": "York is very fortunate in having much land in all of its peach districts that is easily prepared"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "40977-8",
+     "word_index": 26715,
+     "match": "mother lost in admiration of its",
+     "context": "scrap book in which his step mother lost in admiration of its contents declares he entered all things"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "16317-8",
+     "word_index": 116105,
+     "match": "modern life If any one is",
+     "context": "most unpleasant and unwholesome features of modern life If any one is so dim of vision as to"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "21007-8",
+     "word_index": 37646,
+     "match": "made late in April or in",
+     "context": "my visit to this place been made late in April or in May there might have been a"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "31804-8",
+     "word_index": 16750,
+     "match": "much longer I am often ill",
+     "context": "shall not have use for money much longer I am often ill more ill than any one supposes"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "14574-8",
+     "word_index": 20159,
+     "match": "minutes later into an office in",
+     "context": "past twelve He stepped forty five minutes later into an office in which sat two men with their"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "13601-8",
+     "word_index": 174905,
+     "match": "Mosaic law in any of its",
+     "context": "has nothing to do with that Mosaic law in any of its parts because Christ has made him"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "35918-8",
+     "word_index": 6858,
+     "match": "much like it anyway only it'll",
+     "context": "round with a hat Something very much like it anyway only it'll be my money that goes into"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "50361-0",
+     "word_index": 19739,
+     "match": "my lucky I ave ooked it",
+     "context": "to the tents I ve cut my lucky I ave ooked it skedaddled done a bunk run away"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "53159-0",
+     "word_index": 25877,
+     "match": "my loan I accept of it",
+     "context": "take it and discharge me of my loan I accept of it where it is mocked Calvagh and"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "62963-0",
+     "word_index": 26746,
+     "match": "manner Leave it all of it",
+     "context": "Then with an abrupt change of manner Leave it all of it and tell me some things I"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "32183-8",
+     "word_index": 90561,
+     "match": "Mr Lloyd it apparently owes its",
+     "context": "the play and to this says Mr Lloyd it apparently owes its title The play it appears was"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "55330-0",
+     "word_index": 199889,
+     "match": "My life is almost over I",
+     "context": "could come to a better market My life is almost over I am like one waiting for the"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "51252-0",
+     "word_index": 24106,
+     "match": "Misk l It also occurs in",
+     "context": "iii though its Arab equivalent is Misk l It also occurs in the Kath before quoted clearly showing"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "17357-8",
+     "word_index": 105340,
+     "match": "me Looking it all over I",
+     "context": "she said Mr Norman has told me Looking it all over I don't see that there is much"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "27589-8",
+     "word_index": 19827,
+     "match": "Mr Lingard in any other instance",
+     "context": "the king's disputes with the ecclesiastics Mr Lingard in any other instance would have readily traced he states"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "33550-8",
+     "word_index": 158117,
+     "match": "mesne lords it also owed its",
+     "context": "one market To successive priors as mesne lords it also owed its earliest municipal privileges King John's charter"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "12217-8",
+     "word_index": 10282,
+     "match": "much loss in amount or in",
+     "context": "must be easy to keep without much loss in amount or in quality perhaps for long periods until"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "38177-8",
+     "word_index": 46683,
+     "match": "Mr Lovely in accents of incredulity",
+     "context": "write verse like that Poems said Mr Lovely in accents of incredulity To be sure poems but such"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "22775-8",
+     "word_index": 32580,
+     "match": "my library is an orchard is",
+     "context": "the suggestion soon fades away That my library is an orchard is forgotten perhaps within ten minutes if"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "1192-0",
+     "word_index": 19101,
+     "match": "my letter in anger or in",
+     "context": "Tell me how did he receive my letter in anger or in scorn LUCY Neither but what was"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "13061-8",
+     "word_index": 50699,
+     "match": "monsieur life is an oasis in",
+     "context": "who once said to me Oui monsieur life is an oasis in which there is many a desert"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "47679-0",
+     "word_index": 90259,
+     "match": "my lord I am obliged in",
+     "context": "crowns your other virtues But here my lord I am obliged in common prudence to stop short and"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "33494-8",
+     "word_index": 35712,
+     "match": "modern life in all of its",
+     "context": "fact of the extent to which modern life in all of its phases is becoming based upon books"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "40464-8",
+     "word_index": 55396,
+     "match": "my love is another's Oh I",
+     "context": "do not love you and that my love is another's Oh I am not that sort of man"
+    },
+    {
+     "control": false,
+     "qid": "L2v0",
+     "query": "MLIAOI",
+     "mism": 0,
+     "doc": "16426-8",
+     "word_index": 92272,
+     "match": "me Leave it alone or it",
+     "context": "cane my Indian attendant immediately warned me Leave it alone or it will make you fall down precipices"
+    }
+   ]
   },
   "L2v1": {
    "query": "MLIAOL",
    "kmax": 0,
    "hits_by_mismatch": [
-    0
+    13
    ],
    "control_mean_by_mismatch": [
-    0.09
+    26.48
    ],
-   "p_primary": 1.0,
-   "p_secondary": 1.0,
+   "p_primary": 0.801980198019802,
+   "p_secondary": 0.801980198019802,
    "p_primary_bonferroni": 1,
    "p_secondary_bonferroni": 1,
-   "hits": []
+   "hits": [
+    {
+     "control": false,
+     "qid": "L2v1",
+     "query": "MLIAOL",
+     "mism": 0,
+     "doc": "47263-8",
+     "word_index": 187576,
+     "match": "matures late in August Ord Lond",
+     "context": "sprightly stone free large ovoid plump matures late in August Ord Lond Hort Soc Cat Ord is allied"
+    },
+    {
+     "control": false,
+     "qid": "L2v1",
+     "query": "MLIAOL",
+     "mism": 0,
+     "doc": "44481-8",
+     "word_index": 43991,
+     "match": "married love is at once lost",
+     "context": "the place The happy privacy of married love is at once lost The quiet wisdom peace and loving"
+    },
+    {
+     "control": false,
+     "qid": "L2v1",
+     "query": "MLIAOL",
+     "mism": 0,
+     "doc": "46917-8",
+     "word_index": 28580,
+     "match": "me Lied I as others lie",
+     "context": "me God ope'd His heart to me Lied I as others lie They deceived so have I On"
+    },
+    {
+     "control": false,
+     "qid": "L2v1",
+     "query": "MLIAOL",
+     "mism": 0,
+     "doc": "20776-0",
+     "word_index": 18934,
+     "match": "MONOGRAMS Last inside and outside letters",
+     "context": "to X Illustration FIG ALPHABETS FOR MONOGRAMS Last inside and outside letters MONOGRAM COMPOSED OF LETTERS A AND"
+    },
+    {
+     "control": false,
+     "qid": "L2v1",
+     "query": "MLIAOL",
+     "mism": 0,
+     "doc": "42214-8",
+     "word_index": 114199,
+     "match": "myself launched in an offhand lecture",
+     "context": "town The next moment I found myself launched in an offhand lecture on my travels And I should"
+    },
+    {
+     "control": false,
+     "qid": "L2v1",
+     "query": "MLIAOL",
+     "mism": 0,
+     "doc": "47339-0",
+     "word_index": 2947,
+     "match": "much larger It also opens late",
+     "context": "the garden but the flowers are much larger It also opens late in the afternoon and withers the"
+    },
+    {
+     "control": false,
+     "qid": "L2v1",
+     "query": "MLIAOL",
+     "mism": 0,
+     "doc": "43707-8",
+     "word_index": 65246,
+     "match": "married life In an old Latin",
+     "context": "language the duties and responsibilities of married life In an old Latin work ascribing the invention of the"
+    },
+    {
+     "control": false,
+     "qid": "L2v1",
+     "query": "MLIAOL",
+     "mism": 0,
+     "doc": "54302-0",
+     "word_index": 52525,
+     "match": "mother living in an old log",
+     "context": "of six children and father and mother living in an old log house on the farm Just at"
+    },
+    {
+     "control": false,
+     "qid": "L2v1",
+     "query": "MLIAOL",
+     "mism": 0,
+     "doc": "34840-0",
+     "word_index": 114422,
+     "match": "may liue in an other life",
+     "context": "take ende in thee that I may liue in an other life without thee being now charged with"
+    },
+    {
+     "control": false,
+     "qid": "L2v1",
+     "query": "MLIAOL",
+     "mism": 0,
+     "doc": "44533-8",
+     "word_index": 80884,
+     "match": "may let it alone Or listen",
+     "context": "And you who don't like it may let it alone Or listen a little and see How quietly"
+    },
+    {
+     "control": false,
+     "qid": "L2v1",
+     "query": "MLIAOL",
+     "mism": 0,
+     "doc": "51491-0",
+     "word_index": 628423,
+     "match": "M ller in Among other lecturers",
+     "context": "was the celebrated Oxford professor Max M ller in Among other lecturers may be named Renan of Paris"
+    },
+    {
+     "control": false,
+     "qid": "L2v1",
+     "query": "MLIAOL",
+     "mism": 0,
+     "doc": "2578-8",
+     "word_index": 72971,
+     "match": "must love it as one loves",
+     "context": "a corporation says and orator one must love it as one loves a family whereas the affections and"
+    },
+    {
+     "control": false,
+     "qid": "L2v1",
+     "query": "MLIAOL",
+     "mism": 0,
+     "doc": "29725-8",
+     "word_index": 70584,
+     "match": "much longer if an old labouring",
+     "context": "boys and this might have lasted much longer if an old labouring servant had not come into the"
+    }
+   ]
   },
   "L3v0": {
    "query": "WTBIMPANETP",
@@ -76,18 +479,29 @@
    "hits_by_mismatch": [
     0,
     0,
-    0
+    1
    ],
    "control_mean_by_mismatch": [
     0.0,
-    0.0,
-    0.0
+    0.01,
+    0.82
    ],
    "p_primary": 1.0,
-   "p_secondary": 1.0,
+   "p_secondary": 0.5247524752475248,
    "p_primary_bonferroni": 1,
    "p_secondary_bonferroni": 1,
-   "hits": []
+   "hits": [
+    {
+     "control": false,
+     "qid": "L3v0",
+     "query": "WTBIMPANETP",
+     "mism": 2,
+     "doc": "44497-8",
+     "word_index": 3678,
+     "match": "with the biscuit in my pocket and got upon the poop",
+     "context": "have said after leaving the baker with the biscuit in my pocket and got upon the poop The skipper had gone below with"
+    }
+   ]
   },
   "L3v1": {
    "query": "MTBIMPANETP",
@@ -95,18 +509,39 @@
    "hits_by_mismatch": [
     0,
     0,
-    0
+    2
    ],
    "control_mean_by_mismatch": [
     0.0,
     0.0,
-    0.0
+    0.52
    ],
    "p_primary": 1.0,
-   "p_secondary": 1.0,
+   "p_secondary": 0.12871287128712872,
    "p_primary_bonferroni": 1,
    "p_secondary_bonferroni": 1,
-   "hits": []
+   "hits": [
+    {
+     "control": false,
+     "qid": "L3v1",
+     "query": "MTBIMPANETP",
+     "mism": 2,
+     "doc": "55262-0",
+     "word_index": 116252,
+     "match": "made to be is just paper and nothing else The reader",
+     "context": "what it really is and was made to be is just paper and nothing else The reader is pretty sure to make some"
+    },
+    {
+     "control": false,
+     "qid": "L3v1",
+     "query": "MTBIMPANETP",
+     "mism": 2,
+     "doc": "18310-8",
+     "word_index": 93219,
+     "match": "man to be a mere pretext and nothing else To expel",
+     "context": "accusation itself appeared to the old man to be a mere pretext and nothing else To expel the small Water clan alone was"
+    }
+   ]
   },
   "L4v0": {
    "query": "MLIABOAIAQC",
@@ -114,18 +549,29 @@
    "hits_by_mismatch": [
     0,
     0,
-    0
+    1
    ],
    "control_mean_by_mismatch": [
     0.0,
     0.0,
-    0.0
+    0.3
    ],
    "p_primary": 1.0,
-   "p_secondary": 1.0,
+   "p_secondary": 0.25742574257425743,
    "p_primary_bonferroni": 1,
    "p_secondary_bonferroni": 1,
-   "hits": []
+   "hits": [
+    {
+     "control": false,
+     "qid": "L4v0",
+     "query": "MLIABOAIAQC",
+     "mism": 2,
+     "doc": "13520-8",
+     "word_index": 20661,
+     "match": "my life is now blotted out and I am a child",
+     "context": "thou shouldst come to me All my life is now blotted out and I am a child with thee once more And now"
+    }
+   ]
   },
   "L4v1": {
    "query": "MLIABDAIAQC",
@@ -138,7 +584,7 @@
    "control_mean_by_mismatch": [
     0.0,
     0.0,
-    0.0
+    0.26
    ],
    "p_primary": 1.0,
    "p_secondary": 1.0,
@@ -171,20 +617,71 @@
    "hits_by_mismatch": [
     0,
     0,
-    0,
-    0
+    1,
+    4
    ],
    "control_mean_by_mismatch": [
     0.0,
     0.0,
-    0.0,
-    0.01
+    0.08,
+    4.85
    ],
-   "p_primary": 1.0,
-   "p_secondary": 1.0,
-   "p_primary_bonferroni": 1,
+   "p_primary": 0.07920792079207921,
+   "p_secondary": 0.4752475247524752,
+   "p_primary_bonferroni": 0.7920792079207921,
    "p_secondary_bonferroni": 1,
-   "hits": []
+   "hits": [
+    {
+     "control": false,
+     "qid": "L5v0",
+     "query": "ITTMTSAMSTGAB",
+     "mism": 2,
+     "doc": "45061-8",
+     "word_index": 34505,
+     "match": "it they take makes them sillier and more stupid than they were before",
+     "context": "to me that every glass of it they take makes them sillier and more stupid than they were before Why do you ask me Jessie"
+    },
+    {
+     "control": false,
+     "qid": "L5v0",
+     "query": "ITTMTSAMSTGAB",
+     "mism": 3,
+     "doc": "48149-0",
+     "word_index": 69492,
+     "match": "them that it makes them Suppose a man so to place a body",
+     "context": "it is false to say of them that it makes them Suppose a man so to place a body that left to itself it will"
+    },
+    {
+     "control": false,
+     "qid": "L5v0",
+     "query": "ITTMTSAMSTGAB",
+     "mism": 3,
+     "doc": "30608-0",
+     "word_index": 143715,
+     "match": "to them that mourn this shall at the same time be accompanied by",
+     "context": "shows mercy to the meek and to them that mourn this shall at the same time be accompanied by a manifestation of anger Pg against"
+    },
+    {
+     "control": false,
+     "qid": "L5v0",
+     "query": "ITTMTSAMSTGAB",
+     "mism": 3,
+     "doc": "43280-0",
+     "word_index": 57034,
+     "match": "it to the Church that the altar might sanctify the gift as he",
+     "context": "s gold He would have given it to the Church that the altar might sanctify the gift as he said but I would not No"
+    },
+    {
+     "control": false,
+     "qid": "L5v0",
+     "query": "ITTMTSAMSTGAB",
+     "mism": 3,
+     "doc": "63158-0",
+     "word_index": 40099,
+     "match": "time That turns me the stomach as you say Thanks thanks Antonio but",
+     "context": "Troouble let us not lose the time That turns me the stomach as you say Thanks thanks Antonio but take it away I cannot more"
+    }
+   ]
   }
  },
  "positive_controls": {
@@ -193,29 +690,59 @@
    "hits_by_mismatch": [
     1,
     0,
-    0,
-    1
+    5,
+    338
    ],
    "examples": [
     {
      "control": false,
      "qid": "POS_PP",
      "query": "IIATUATASMI",
-     "mism": 0,
-     "doc": "pg1342.txt",
-     "word_index": 5092,
-     "match": "It is a truth universally acknowledged that a single man in",
-     "context": "Illustration PRIDE AND PREJUDICE Chapter I It is a truth universally acknowledged that a single man in possession of a good fortune must"
+     "mism": 3,
+     "doc": "62375-0",
+     "word_index": 13313,
+     "match": "I I wanted to get at the fellow s mind if",
+     "context": "and I am fairly hit said I I wanted to get at the fellow s mind if he has any it did not"
     },
     {
      "control": false,
      "qid": "POS_PP",
      "query": "IIATUATASMI",
      "mism": 3,
-     "doc": "pg76.txt",
-     "word_index": 98661,
-     "match": "if it ain t unregular and irreligious to sejest it I",
-     "context": "make a saw out of Tom if it ain t unregular and irreligious to sejest it I says there s an old rusty"
+     "doc": "35143-8",
+     "word_index": 114807,
+     "match": "if I am to confess a smart at this moment it",
+     "context": "very opposite of all these and if I am to confess a smart at this moment it is in feeling that I am"
+    },
+    {
+     "control": false,
+     "qid": "POS_PP",
+     "query": "IIATUATASMI",
+     "mism": 3,
+     "doc": "53032-0",
+     "word_index": 50553,
+     "match": "in amazement at the unprovoked attack on her son May I",
+     "context": "of Mrs Jay Blenkinsop who gaped in amazement at the unprovoked attack on her son May I ask began Edgar Jay Blenkinsop less"
+    },
+    {
+     "control": false,
+     "qid": "POS_PP",
+     "query": "IIATUATASMI",
+     "mism": 3,
+     "doc": "35110-8",
+     "word_index": 114749,
+     "match": "Image is a triumph and a manifestation and a monument in",
+     "context": "and Images are painted For the Image is a triumph and a manifestation and a monument in memory of the victory of those"
+    },
+    {
+     "control": false,
+     "qid": "POS_PP",
+     "query": "IIATUATASMI",
+     "mism": 3,
+     "doc": "45368-0",
+     "word_index": 262686,
+     "match": "individual instances and towards inquiry and experiment and scepticism And it",
+     "context": "qualified statements towards an examination of individual instances and towards inquiry and experiment and scepticism And it may not surprise the reader to"
     }
    ]
   },
@@ -233,8 +760,8 @@
      "qid": "POS_MD2",
      "query": "CMIQYANMZLP",
      "mism": 2,
-     "doc": "pg2701.txt",
-     "word_index": 4494,
+     "doc": "2701-0",
+     "word_index": 4492,
      "match": "Call me Ishmael Some years ago never mind how long precisely",
      "context": "boundless sea Whale Song CHAPTER Loomings Call me Ishmael Some years ago never mind how long precisely having little or no money in"
     }
