@@ -31,3 +31,8 @@ Policy: share only verified results, at most one well-formed item per finding, w
 ### 4. dCode McCormick page
 - Target: https://www.dcode.fr/mccormick-cipher (contact form)
 - Body: offer the CC0 consensus transcription with uncertainty markup as a reference for their typed version.
+
+## Email outreach (monitor, user-approved 2026-12-07)
+| 2026-12-07 | derek.abbott@adelaide.edu.au | Tamam Shud code: initial-letter search over ~2.7 billion words | sent |
+
+| 2026-12-07 | Prof. Derek Abbott (Adelaide) replied to the Tamam Shud email: "Nice work!" | no reply needed |
