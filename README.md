@@ -1,5 +1,7 @@
 # cold-ciphers
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25011764.svg)](https://doi.org/10.5281/zenodo.25011764)
+
 **Rigorous, reproducible tests and machine-readable corpora for four lesser-studied unbroken ciphertexts:** the Ricky McCormick notes (FBI, 1999), the Tamam Shud / Somerton Man code (1948), the D'Agapeyeff cipher (1939) and the Shugborough inscription.
 
 Write-up: **https://frostbyrne.github.io/cold-ciphers/**
